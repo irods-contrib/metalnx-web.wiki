@@ -1,4 +1,4 @@
-![Metalnx Logo](docs/IMAGES/mlx_logo_blue.png)
+![Metalnx Logo](https://github.com/Metalnx/metalnx-web/blob/revision1/docs/IMAGES/mlx_logo_blue.png)
 
 # What is Metalnx?
 
