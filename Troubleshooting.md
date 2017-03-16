@@ -1,3 +1,23 @@
+## Migrating from Metalnx 1.0.X to Metalnx 1.1.0
+
+If you already have an instance of Metalnx up and running on your environment and want to upgrade it to the latest version make sure you read this note. There are some configuration parameters that have been added and are required by the application to work properly with microservices.
+
+After downloading the Metalnx package and installing it, run `python /opt/emc/setup_metalnx.py`. This script will set up the environment for you. Well, in the particular case of migration, everything is already set up and your configuration files already have the correct values for your **current** environment.
+
+However, there is a very important step in the script that deserves special attention when migrating Metalnx. The fifth step of the set up process, the script will ask whether or not you want to use your current set up. Make sure you answer ***no***.
+
+```
+[*] Executing config_existing_setup (5/13)
+   - It will save your current installed of metalnx and will restore them after update
+    * Detected current installation of Metalnx.
+Do you wish to use the current setup instead of creating a new one? (yes, no) [no]:
+```
+
+By answering ***no***, the script will be forced to ask you the credentials once again, but most importantly, it will ***update*** your configuration files and they will now be compatible with the latest Metalnx version. 
+
+***Do not worry about having to retype everything again, Metalnx keeps the values you last typed in, so you do not have to write things that you already have defined before.***
+
+
 ## Setup iRODS Negotiation
 Before running the Metalnx set up script, you need to make sure your iRODS negotiation paramaters are correct.
 
