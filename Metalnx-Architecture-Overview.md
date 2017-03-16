@@ -1,0 +1,137 @@
+# Metalnx Architecture Overview
+
+## emc-metalnx-core
+
+### Packages
+
+#### dao
+Data Access Object package. If, for example, the Metalnx database schema changes, that's where thoses changes will take place. In this package, it is defined all interfaces as well as implementation for the current schema.
+
+#### entities
+User, Group, Resource, Server, Metadata and many others are examples of entities in both Metalnx and iRODS ecosystem. Note that they all start with `DataGrid`. This is the prefix we use in the project.
+
+If a new feature is implemented, let's say feature X and it requires you to create classes A, B and C, that's where you should be adding those new entities. So, they will be named `DataGridA`, `DataGridB` and `DataGridC`.
+
+#### exceptions
+
+This is the package where Metalnx exceptions live. If any new exception is necessary, this is the package where it should be added. For example, DataGridExpiredFeatureXException.
+
+#### utils
+
+Comparators & Helper classes stay in this package. There are some methods that check if a file is of a certain type, for example `BAM`, `VCF`, `JPEG`, and `Illumina`. There are more like helper methods used by other classes or services.
+
+#### resources
+Under the *resources* folder, we have `xml` files where there is some spring configuration as well as hibernate configuration: DB dialect, username, password, URL and driver name, for example.
+		
+## emc-metalnx-services
+
+This is a Metlanx subproject containing all services that compose our service layer. The service layer is used by our controllers (it will be covered later on) to do a specific job either in iRODS or in the Metalnx database.
+
+### Packages
+
+#### context
+This package contains a class responsible for parsing all credentials from the `*.properties`. It will decode credentials to be able to authenticate against iRODS and DBs like MySQL and PostgreSQL.
+
+#### utils
+This package is related to the upload mechanism used in Metalnx versions 1.0.X. It will be removed any time soon.
+
+#### auth
+Packages where the classes used for iRODS authentication live.
+
+#### Exception
+Some other Metalnx exceptions. The clases in this package will be either removed or moved into the `core`.
+
+#### Interfaces
+Package where all interfaces for all services are defined.
+
+#### irods
+Implementation of all services that talk to iRODS.
+
+#### machine
+Implementation of services that talk to RMD (Remote Monitor Daemon). For more information about RMD, check out this [link](https://github.com/Metalnx/metalnx-rmd).
+
+#### test
+
+Contains all unit tests corresponding to the service layer.
+
+## emc-metalnx-shared
+Part of the application that contains functionalities shared by both a rods admin and a rods user. Collections, favorites, file operations (move, copy, etc), shared links, metadata, permission, template are all operations that both admins and users can perform. That is the reason they stay in this subproject.
+
+### Packages
+
+#### controller
+
+Controllers provide access to the Metalnx service layer that can be used by users and admins.
+
+#### utils
+
+Helper class to retrieve the user currently logged into the application.
+
+####  interceptors
+Very useful when it's necessary to do something before or after each request. The `HttpResponseHandlerInterceptor` will intercept all HTTP responses from the server to the client and add few params: user details, metalnx version and URL mapping.
+
+#### modelattribute
+This package contains all representation to objects that will go to the frontend. BreadCrumb, Collection forms, Template forms, Collections forms, URLs, and preferences are all things used on the UI to properly render the page.
+
+#### utils
+
+Again, a package to keep helper class, but this is a kind of special one. This package will contain a class named `EmcMetalnxVersion`. This class is created only when you build Metalnx. It contains information related to the build: version, build number and build time. Such information is used on the *about* page.
+
+#### resources
+
+The *resources* folder is where files more related to frontend live. Under the `static` folder we have static files used on the frontend such as `*.css`, `*js`, fonts and images. `views` is the folder that contains HTML files for pages that can be seen by admins and users (for example, collections, metadata, permission, templates and login). `i18n` contains labels used by the app translated in English, French and Portuguese (the default language is English).
+
+## emc-metalnx-ui-admin
+Part of the app only for rods admins (Dashboard, Group, User, and Resource management).
+	
+### Packages
+
+#### controllers
+Controllers in this package provide access to the Metalnx service layer that can be used only by admins.
+
+#### handler
+Classes that handle authentication failure and success.
+	
+#### jobs
+Sync job responsible for synchronizing users & groups between iRODS and the Metalnx DB. It polls iRODS looking for new users or groups. This is necessary because Metalnx has other information about users and groups (such as first name, last name, email, etc) and they should be the same entries that exist in iRODS.
+	
+#### modelattribute
+Representation of objects that will go on the UI, but only available to admins such as group, user and resource management forms.
+
+## emc-metalnx-ui-user
+Legacy subproject. Everything in this package will be moved to the Shared project.
+
+## emc-metalnx-web
+
+This is the subproject that is the actual Web application of Metalnx. All other subprojects compose the backend side of the app while this one is the application shipped to users.
+
+It contains all properties files: `{irods, database, msi, security, log4j, mysql, postgresql}.properties` that can be modified by Metalnx administrators from inside aservlet container like Tomcat. 
+
+There are three locations for these files (all user `src/main/conf`): `dev`, `integration-tests` and `preprod`. Each location has a copy of all of them. The reason we have those three places is because the files under `dev` will be used in development, the ones under `integration-test` will be used for testing and finally the ones inside `preprod` will be the ones that will go to production.
+
+`src/main/webapp/WEB-INF` keeps `xml` files used for Web application configuration. Here is what every file does:
+
+ - applicationContext.xml
+	- security: who has access to each URL (rodsadmin, rodsuser, anonymus)
+	- configure login
+		- URL pattern /login/
+		- what to do in case of failure and in case of success
+		- invalid session (URL)
+	- thymeleaf configuration
+		- template engine
+		- HTML version -> HTML 5
+	- I18N configuration
+	- Interceptors
+	- Static files classpath
+- web.xml
+	- custom error pages for 403, 404, 500
+	- HTTPS configuration
+	- Session expiration time
+	- Character encoding
+
+#### test package
+
+Contains all UI tests using Selenium.
+
+***That's it! Enjoy Metalnx!***
+
