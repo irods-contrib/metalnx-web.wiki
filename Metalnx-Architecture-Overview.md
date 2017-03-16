@@ -38,8 +38,8 @@ This package is related to the upload mechanism used in Metalnx versions 1.0.X. 
 #### auth
 Packages where the classes used for iRODS authentication live.
 
-#### Exception
-Some other Metalnx exceptions. The clases in this package will be either removed or moved into the `core`.
+#### exceptions
+Some other Metalnx exceptions. The classes in this package will be either removed or moved into the `core`.
 
 #### Interfaces
 Package where all interfaces for all services are defined.
