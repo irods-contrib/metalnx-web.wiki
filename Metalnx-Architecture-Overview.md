@@ -38,6 +38,9 @@ This package is related to the upload mechanism used in Metalnx versions 1.0.X. 
 #### auth
 Packages where the classes used for iRODS authentication live.
 
+#### Exception
+Some other Metalnx exceptions. The clases in this package will be either removed or moved into the `core`.
+
 #### Interfaces
 Package where all interfaces for all services are defined.
 
@@ -94,6 +97,9 @@ Sync job responsible for synchronizing users & groups between iRODS and the Meta
 	
 #### modelattribute
 Representation of objects that will go on the UI, but only available to admins such as group, user and resource management forms.
+
+## emc-metalnx-ui-user
+Legacy subproject. Everything in this package will be moved to the Shared project.
 
 ## emc-metalnx-web
 
