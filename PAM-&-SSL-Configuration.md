@@ -1,5 +1,3 @@
-# PAM & SSL configuration
-
 This post explains how to configure Metalnx to work with an iRODS grid set up to use SSL and PAM.
 
 ## iRODS
