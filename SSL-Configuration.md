@@ -1,0 +1,104 @@
+# SSL configuration
+
+This post explains how to configure Metalnx to work with an iRODS grid set up to use SSL.
+
+## iRODS
+
+In this section, we provide a quick guide on how to configure iRODS with SSL. If you want more information about it, we encourage you to check out this [SSL and PAM presentation](http://slides.com/irods/ugm2016-ssl-and-pam#/) by iRODS.
+
+To configure SSL in iRODS you need create a directory on the icat server to hold the certificates. For the purpose of this Wiki post, we use self-signed certificates, but the process is similar if you have a certificate issued by a certificate authority. 
+
+Run the following commands to create the private key, certificate and Diffie-Hellman parameters in `/etc/irods/ssl/`:
+        
+       $ mkdir /etc/irods/ssl
+       $ cd /etc/irods/ssl
+       $ openssl genrsa -out irods.key                                     # generate an RSA key
+       $ openssl req -new -x509 -key irods.key -out irods.crt -days 365    # Generate self-signed certificate
+       $ openssl dhparam -2 -out dhparams.pem 2048                         # Generate some Diffie-Hellman parameters
+
+Make sure your */etc/irods/ssl* looks like:
+
+```
+$ ls -l /etc/irods/ssl
+-rw-rw-r-- 1 irods irods 1277 Dec 13 01:48 irods.crt
+-rw-rw-r-- 1 irods irods  424 Dec 13 01:50 dhparams.pem
+-rw-rw-r-- 1 irods irods 1675 Dec 13 01:46 server.key
+```
+
+In addition, change the iCAT server to require SSL for all connections. Update the `/etc/irods/core.re` file to use `CS_NEG_REQUIRE` as follows:
+
+    acPreConnect(*OUT) { *OUT="CS_NEG_REQUIRE"; }
+
+Now, update the clients to use SSL. The first client we will update is the iRODS service account. Your `irods_environment.json` shoud be similar to this:
+
+```
+{
+    "irods_host": "icat.com",
+    "irods_port": 1247,
+    "irods_default_resource": "demoResc",
+    "irods_home": "/tempZone/home/rods",
+    "irods_cwd": "/tempZone/home/rods",
+    "irods_user_name": "rods",
+    "irods_zone_name": "tempZone",
+    "irods_client_server_negotiation": "request_server_negotiation",
+    "irods_client_server_policy": "CS_NEG_REQUIRE",
+    "irods_encryption_key_size": 32,
+    "irods_encryption_salt_size": 8,
+    "irods_encryption_num_hash_rounds": 16,
+    "irods_encryption_algorithm": "AES-256-CBC",
+    "irods_default_hash_scheme": "SHA256",
+    "irods_match_hash_policy": "compatible",
+    "irods_server_control_plane_port": 1248,
+    "irods_server_control_plane_key": "TEMPORARY__32byte_ctrl_plane_key",
+    "irods_server_control_plane_encryption_num_hash_rounds": 16,
+    "irods_server_control_plane_encryption_algorithm": "AES-256-CBC",
+    "irods_maximum_size_for_single_buffer_in_megabytes": 32,
+    "irods_default_number_of_transfer_threads": 4,
+    "irods_transfer_buffer_size_for_parallel_transfer_in_megabytes": 4,
+    "irods_ssl_certificate_chain_file": "/etc/irods/ssl/irods.crt",
+    "irods_ssl_certificate_key_file": "/etc/irods/ssl/server.key",
+    "irods_ssl_dh_params_file": "/etc/irods/ssl/dhparams.pem",
+    "irods_ssl_ca_certificate_file": "/etc/irods/ssl/irods.crt"
+}
+```
+Notice that we changed the `irods_client_server_policy` to `CS_NEG_REQUIRE` and added SSL configuration parameters:
+
+```
+    "irods_client_server_policy": "CS_NEG_REQUIRE",
+    "irods_ssl_certificate_chain_file": "/etc/irods/ssl/irods.crt",
+    "irods_ssl_certificate_key_file": "/etc/irods/ssl/server.key",
+    "irods_ssl_dh_params_file": "/etc/irods/ssl/dhparams.pem",
+    "irods_ssl_ca_certificate_file": "/etc/irods/ssl/irods.crt"
+```
+
+Now, restart the iRODS service:
+
+    ./iRODS/irodsctl restart
+
+## Log in iRODS
+
+After all that configuration, you should be able to log in iRODS without any problems.
+
+	$ iinit 
+	Enter your current iRODS password:
+	$ ils
+	/tempZone/home/rods
+	
+## Metalnx
+
+The next step is to configure the Metalnx application. We need to tell the JVM to trust our certificate. This can be done by running the following command:
+
+    cd /etc/irods/ssl
+    keytool -import -alias irodscertificate -file /etc/irods/ssl/irods.crt -keystore irodskeystore
+
+The command above will create a keystore called *irodskeystore* in `/etc/irods/ssl`. The Metalnx `setup_script.py` will look for `irodskeystore` inside `/etc/irods/ssl` automatically.
+
+After creating the irods keystore file, you can run `python /opt/emc/setup_script.py` to configure Metalnx.
+
+## Tomcat
+
+Finally, there is only one configuration to be done. Specify to Tomcat where the `irodskeystore` file is, so the Metalnx Web server is able to communicate properly with iRODS using SSL. 
+
+To do so, modify the `JAVA_OPTS` option in the file `/etc/default/tomcat7`:
+
+    JAVA_OPTS="-Djavax.net.ssl.trustStore=/etc/irods/ssl/irodskeystore -Djavax.net.ssl.trustStorePassword=<keystore-password>"
