@@ -161,3 +161,5 @@ Finally, there is only one configuration to be done. Specify to Tomcat where the
 To do so, modify the `JAVA_OPTS` option in the file `/etc/default/tomcat7`:
 
     JAVA_OPTS="-Djavax.net.ssl.trustStore=/etc/irods/ssl/irodskeystore -Djavax.net.ssl.trustStorePassword=<keystore-password>"
+
+That's it! Enjoy Metalnx!
