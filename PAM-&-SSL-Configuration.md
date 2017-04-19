@@ -1,6 +1,6 @@
-# SSL configuration
+# PAM & SSL configuration
 
-This post explains how to configure Metalnx to work with an iRODS grid set up to use SSL.
+This post explains how to configure Metalnx to work with an iRODS grid set up to use SSL and PAM.
 
 ## iRODS
 
@@ -75,7 +75,7 @@ Now, restart the iRODS service:
 
     ./iRODS/irodsctl restart
 
-## Log in iRODS
+### Log in iRODS
 
 After all that configuration, you should be able to log in iRODS without any problems.
 
@@ -84,6 +84,67 @@ After all that configuration, you should be able to log in iRODS without any pro
 	$ ils
 	/tempZone/home/rods
 	
+### PAM
+
+This section provides you a quick explanation on how to set up PAM authentication in iRODS.
+
+First, creat a unix user *metalnx* with password *metalnx* by running:
+
+       $ sudo useradd metalnx
+       $ sudo passwd metalnx
+
+*metalnx* will be the user used to authenticate in iRODS via PAM.
+
+### PAM configuration in iRODS
+
+The *metalnx* user still needs to be added to the iRODS database. Do that by running:
+
+        $ iadmin mkuser metalnx rodsuser
+
+Also, modify the `irods_environment.json` file on the client to use PAM as the authentication scheme:
+
+       "irods_authentication_scheme": "PAM"
+
+iRODS comes with a tool used for testing basic PAM authentication. You can run it to check if you are able to authenticate:
+
+       iRODS/server/bin/PamAuthCheck metalnx
+
+*Note that this program waits for you to type the password without any prompt. So, after running the command above ensure that you type your password correctly. This tool returns `Authenticated` or `Not Authenticated`*.
+
+### iRODS PAM file
+
+Next, we need to configure the iRODS PAM file: 
+
+       sudo su - root -c 'echo "auth sufficient pam_unix.so" > /etc/pam.d/irods' 
+
+In this case, the `pam_unix.so` module is used for traditional password authentication.
+
+Double checking...
+
+       $ cat /etc/pam.d/irods
+	   auth sufficient pam_unix.so
+
+This should be enough for you to get PAM authentication working on your system. 
+
+Do not forget to update `irods_environment.json` on the client. Set the `irods_user_name` to **metalnx** and the `irods_authentication_scheme` to **PAM**:
+
+```
+{
+    "irods_host": "icat.renci.org",
+    "irods_zone_name": "tempZone",
+    "irods_port": 1247,
+    "irods_user_name": "alice",
+    "irods_authentication_scheme": "PAM",
+    "irods_client_server_negotiation": "request_server_negotiation",
+    "irods_client_server_policy": "CS_NEG_REQUIRE",
+    "irods_ssl_ca_certificate_file": "/etc/irods/ssl/irods.crt",
+    "irods_encryption_key_size": 16,
+    "irods_encryption_salt_size": 8,
+    "irods_encryption_num_hash_rounds": 16,
+    "irods_encryption_algorithm": "AES-256-CBC"
+}
+```
+
 ## Metalnx
 
 The next step is to configure the Metalnx application. We need to tell the JVM to trust our certificate. This can be done by running the following command:
