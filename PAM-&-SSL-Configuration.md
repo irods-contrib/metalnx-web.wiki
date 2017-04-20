@@ -8,11 +8,11 @@ To configure SSL in iRODS you need create a directory on the icat server to hold
 
 Run the following commands to create the private key, certificate and Diffie-Hellman parameters in `/etc/irods/ssl/`:
         
-       $ mkdir /etc/irods/ssl
-       $ cd /etc/irods/ssl
-       $ openssl genrsa -out irods.key                                     # generate an RSA key
-       $ openssl req -new -x509 -key irods.key -out irods.crt -days 365    # Generate self-signed certificate
-       $ openssl dhparam -2 -out dhparams.pem 2048                         # Generate some Diffie-Hellman parameters
+      $ mkdir /etc/irods/ssl
+      $ cd /etc/irods/ssl
+      $ openssl genrsa -out irods.key                                     # generate an RSA key
+      $ openssl req -new -x509 -key irods.key -out irods.crt -days 365    # Generate self-signed certificate
+      $ openssl dhparam -2 -out dhparams.pem 2048                         # Generate some Diffie-Hellman parameters
 
 Make sure your */etc/irods/ssl* looks like:
 
@@ -152,13 +152,11 @@ We need to tell the Java Virtual Machine to trust the irods certificate created 
     cd /etc/irods/ssl
     keytool -import -alias irodscertificate -file /etc/irods/ssl/irods.crt -keystore irodskeystore
 
-The command above will create a keystore called *irodskeystore* in `/etc/irods/ssl`. This keystore is necessary for the `setup_script.py` to check whether or not Metalnx can connect to iRODS.
+The command above will create a keystore called *irodskeystore* in `/etc/irods/ssl`. This keystore is necessary for the `setup_script.py` to check whether or not Metalnx can securely connect to iRODS.
 
 After creating the irods keystore file, you can run `python /opt/emc/setup_script.py` to configure Metalnx. During setup you do not have to provide any additional information about keystores, the script looks for `irodskeystore` inside `/etc/irods/ssl` automatically.
 
-Finally, there is only one configuration to be done. Specify to Tomcat where the `irodskeystore` file is, so the Metalnx Web server is able to communicate properly with iRODS using SSL. 
-
-To do so, modify the `JAVA_OPTS` option in the file `/etc/default/tomcat7`:
+Finally, there is only one configuration to be done. Specify to Tomcat where the `irodskeystore` file is, so the Metalnx Web server is able to communicate with iRODS using SSL. To do so, modify the `JAVA_OPTS` option in the file `/etc/default/tomcat7`:
 
     JAVA_OPTS="-Djavax.net.ssl.trustStore=/etc/irods/ssl/irodskeystore -Djavax.net.ssl.trustStorePassword=<keystore-password>"
 
