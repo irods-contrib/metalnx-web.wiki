@@ -154,7 +154,7 @@ We need to tell the Java Virtual Machine to trust the irods certificate created 
 
 The command above will create a keystore called *irodskeystore* in `/etc/irods/ssl`. This keystore is necessary for the `setup_script.py` to check whether or not Metalnx can securely connect to iRODS.
 
-After creating the irods keystore file, you can run `python /opt/emc/setup_script.py` to configure Metalnx. During setup you do not have to provide any additional information about keystores, the script looks for `irodskeystore` inside `/etc/irods/ssl` automatically.
+After creating the irods keystore file, you can run `python /opt/emc/setup_script.py` to configure Metalnx. At this point, you do not have to provide any additional information about keystores, the script takes care of the setup automatically.
 
 Finally, there is only one configuration to be done. Specify to Tomcat where the `irodskeystore` file is, so the Metalnx Web server is able to communicate with iRODS using SSL. To do so, modify the `JAVA_OPTS` option in the file `/etc/default/tomcat7`:
 
