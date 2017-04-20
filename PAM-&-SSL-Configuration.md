@@ -8,11 +8,11 @@ To configure SSL in iRODS you need create a directory on the icat server to hold
 
 Run the following commands to create the private key, certificate and Diffie-Hellman parameters in `/etc/irods/ssl/`:
         
-     $ mkdir /etc/irods/ssl
-     $ cd /etc/irods/ssl
-     $ openssl genrsa -out irods.key                                     # generate an RSA key
-     $ openssl req -new -x509 -key irods.key -out irods.crt -days 365    # Generate self-signed certificate
-     $ openssl dhparam -2 -out dhparams.pem 2048                         # Generate some Diffie-Hellman parameters
+    $ mkdir /etc/irods/ssl
+    $ cd /etc/irods/ssl
+    $ openssl genrsa -out irods.key                                     # generate an RSA key
+    $ openssl req -new -x509 -key irods.key -out irods.crt -days 365    # Generate self-signed certificate
+    $ openssl dhparam -2 -out dhparams.pem 2048                         # Generate some Diffie-Hellman parameters
 
 Make sure your */etc/irods/ssl* looks like:
 
