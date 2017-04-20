@@ -61,15 +61,13 @@ Now, update the clients to use SSL. The first client we will update is the iRODS
 ```
 Notice that we changed the `irods_client_server_policy` to `CS_NEG_REQUIRE` and added SSL configuration parameters:
 
-```
     "irods_client_server_policy": "CS_NEG_REQUIRE",
     "irods_ssl_certificate_chain_file": "/etc/irods/ssl/irods.crt",
     "irods_ssl_certificate_key_file": "/etc/irods/ssl/server.key",
     "irods_ssl_dh_params_file": "/etc/irods/ssl/dhparams.pem",
     "irods_ssl_ca_certificate_file": "/etc/irods/ssl/irods.crt"
-```
 
-Now, restart the iRODS service:
+Restart the iRODS service:
 
     ./iRODS/irodsctl restart
 
@@ -82,56 +80,53 @@ After all that configuration, you should be able to log in iRODS without any pro
 	$ ils
 	/tempZone/home/rods
 	
-### PAM
+### PAM Configuration
 
-This section provides you a quick explanation on how to set up PAM authentication in iRODS.
-
-First, creat a unix user *metalnx* with password *metalnx* by running:
-
-       $ sudo useradd metalnx
-       $ sudo passwd metalnx
-
-*metalnx* will be the user used to authenticate in iRODS via PAM.
-
-### PAM configuration in iRODS
-
-The *metalnx* user still needs to be added to the iRODS database. Do that by running:
-
-        $ iadmin mkuser metalnx rodsuser
-
-Also, modify the `irods_environment.json` file on the client to use PAM as the authentication scheme:
-
-       "irods_authentication_scheme": "PAM"
-
-iRODS comes with a tool used for testing basic PAM authentication. You can run it to check if you are able to authenticate:
-
-       iRODS/server/bin/PamAuthCheck metalnx
-
-*Note that this program waits for you to type the password without any prompt. So, after running the command above ensure that you type your password correctly. This tool returns `Authenticated` or `Not Authenticated`*.
+This section provides you a quick explanation on how to set up PAM authentication in iRODS. If you do not want use PAM in your system, go to the Metalnx Configuration section.
 
 ### iRODS PAM file
 
-Next, we need to configure the iRODS PAM file: 
+First, we need to configure the iRODS PAM file: 
 
-       sudo su - root -c 'echo "auth sufficient pam_unix.so" > /etc/pam.d/irods' 
+    sudo su - root -c 'echo "auth sufficient pam_unix.so" > /etc/pam.d/irods' 
 
 In this case, the `pam_unix.so` module is used for traditional password authentication.
 
-Double checking...
+### Unix User creation
 
-       $ cat /etc/pam.d/irods
-	   auth sufficient pam_unix.so
+Next, if you want to use the `pam_unix.so` module, every iRODS user must be a Unix user. So, before adding anybody to iRODS make sure you create the corresponding user in unix. For example, with the following lines, we create the user *bob* and set his password by running:
 
-This should be enough for you to get PAM authentication working on your system. 
+    $ sudo useradd bob
+    $ sudo passwd bob
 
-Do not forget to update `irods_environment.json` on the client. Set the `irods_user_name` to **metalnx** and the `irods_authentication_scheme` to **PAM**:
+*bob* will be the user used to authenticate in iRODS via PAM.
+
+### iRODS User Creation
+
+This *bob* user still needs to be added to the iRODS database (no need to set a password in iRODS). Do that by running:
+
+    $ iadmin mkuser bob rodsuser
+
+The following instructions are only necessary if you want to use a command line to interact with iRODS. Metalnx does not require any of the following changes.
+
+Modify the `irods_environment.json` file on the client to use PAM as the authentication scheme:
+
+    "irods_authentication_scheme": "PAM"
+
+iRODS comes with a tool used for testing basic PAM authentication. You can run it to check if you are able to authenticate:
+
+    iRODS/server/bin/PamAuthCheck metalnx
+
+*Note that this program waits for you to type the password without any prompt. So, after running the command above ensure that you type your password correctly. This tool returns `Authenticated` or `Not Authenticated`*.
+
+Now, update the `irods_environment.json` file on the client, set the `irods_user_name` to *bob* and the `irods_authentication_scheme` to PAM:
 
 ```
 {
     "irods_host": "icat.renci.org",
     "irods_zone_name": "tempZone",
     "irods_port": 1247,
-    "irods_user_name": "alice",
+    "irods_user_name": "bob",
     "irods_authentication_scheme": "PAM",
     "irods_client_server_negotiation": "request_server_negotiation",
     "irods_client_server_policy": "CS_NEG_REQUIRE",
@@ -143,11 +138,16 @@ Do not forget to update `irods_environment.json` on the client. Set the `irods_u
 }
 ```
 
-## Metalnx
+## Metalnx Configuration
 
-The next step is to configure the Metalnx application. 
+The next step is to configure the Metalnx application. Before going any further, make sure you have Java 8 or higher installed. You can check your current java version by running:
 
-We need to tell the Java Virtual Machine to trust the irods certificate created earlier. This can be done by running the following command:
+    $ java -version
+    java version "1.8.0_121"
+    Java(TM) SE Runtime Environment (build 1.8.0_121-b13)
+    Java HotSpot(TM) 64-Bit Server VM (build 25.121-b13, mixed mode)
+
+Now, we need to tell the Java Virtual Machine to trust the irods certificate created earlier. This can be done by running the following command:
 
     cd /etc/irods/ssl
     keytool -import -alias irodscertificate -file /etc/irods/ssl/irods.crt -keystore irodskeystore
