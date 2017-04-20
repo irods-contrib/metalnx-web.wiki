@@ -164,13 +164,11 @@ Finally, there is only one configuration to be done. Specify to Tomcat where the
 
 If you want to use HTTPS protocol for secure communication, you can set it up with the Metalnx setup script. 
 
-During the setup process (`python /opt/emc/setup_script.py`), you have to provide credentials for the Metalnx database and iRODS. One of the last steps of this configuration is useful to configure HTTPS in Metalnx. The script asks following question:
+During the setup process (`python /opt/emc/setup_script.py`), one of the last steps is to configure HTTPS. The script asks following question:
 
     Do you want to enable HTTPS on Tomcat and Metalnx? [Y/n]:  
 
-If you answer ***n*** Tomcat will be setup to respond to the HTTP protocol on port 8080. If you press ***Y*** or ***y*** it will configure Tomcat to use SSL encryption (HTTPS) on port 8443.
-
-**Note:** If you answer ***Y*** (the default) Tomcat and Metalnx will be setup to respond only using the HTTPS protocol on port 8443.  
+If you answer ***n*** Tomcat will respond to the HTTP protocol on port 8080. If you press ***Y*** or ***y***, it will configure Tomcat to use SSL encryption (HTTPS) on port 8443.
 
 If you encounter a message in the script that reads:
 
