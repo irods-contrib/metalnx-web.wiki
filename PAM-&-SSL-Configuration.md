@@ -162,7 +162,9 @@ Finally, there is only one configuration to be done. Specify to Tomcat where the
 
 ### HTTPS
 
-If you want to use HTTPS protocol for secure communication, you can set it up with the Metalnx setup script. During the setup process (`python /opt/emc/setup_script.py`), you have to provide credentials for the Metalnx database and iRODS. One of the last steps of this configuration is useful to configure HTTPS in Metalnx. The script asks following question:
+If you want to use HTTPS protocol for secure communication, you can set it up with the Metalnx setup script. 
+
+During the setup process (`python /opt/emc/setup_script.py`), you have to provide credentials for the Metalnx database and iRODS. One of the last steps of this configuration is useful to configure HTTPS in Metalnx. The script asks following question:
 
     Do you want to enable HTTPS on Tomcat and Metalnx? [Y/n]:  
 
