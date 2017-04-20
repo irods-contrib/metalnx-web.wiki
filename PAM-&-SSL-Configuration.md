@@ -145,7 +145,9 @@ Do not forget to update `irods_environment.json` on the client. Set the `irods_u
 
 ## Metalnx
 
-The next step is to configure the Metalnx application. We need to tell the Java Virtual Machine to trust the irods certificate created earlier. This can be done by running the following command:
+The next step is to configure the Metalnx application. 
+
+We need to tell the Java Virtual Machine to trust the irods certificate created earlier. This can be done by running the following command:
 
     cd /etc/irods/ssl
     keytool -import -alias irodscertificate -file /etc/irods/ssl/irods.crt -keystore irodskeystore
