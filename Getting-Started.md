@@ -40,12 +40,14 @@ The command to setup the database will vary between whether you will use MySQL o
 ### Configure PostgreSQL
 
 1) Become the user postgres using the command:
-
-    # su – postgres
+```
+# su – postgres
+```
 
 2) Start the utility psql using the command:
-
+```
     # psql
+```
 
 3) Create the database user metalnx for communication with the database.  (You can use a different database user name and password, but doing so will require manual edits to the Metalnx configuration files.) 
 
