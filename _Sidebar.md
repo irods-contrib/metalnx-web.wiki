@@ -1,4 +1,5 @@
 - [Home](https://github.com/Metalnx/metalnx-web/wiki)
+- [Getting Started](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started)
 - [Development Workflow](https://github.com/Metalnx/metalnx-web/wiki/Development-Workflow)
 - [Metalnx Architecture Overview](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture-Overview)
     - [emc-metalnx-core](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture-Overview#emc-metalnx-core)
