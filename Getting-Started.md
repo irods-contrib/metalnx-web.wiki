@@ -18,27 +18,26 @@ If you want to know what is new in each relase, check out all releases of this p
 
     systemctl status tomcat
 
-**2)** As root, install the Metalnx application from either the rpm or deb package built.  The packages will have names similar to:
+**2)** As root, install the Metalnx application from either the `rpm` or `deb` package built.  The packages will have names similar to:
 
-`emc-metalnx-webapp-1.1.1-X.noarch.rpm`	(CentOS / RHEL like systems)
-`emc-metalnx-webapp-1.1.1-X.noarch.deb`	(Debian like systems)
+`emc-metalnx-webapp-1.X.X-X.noarch.rpm`	(CentOS / RHEL like systems)
+`emc-metalnx-webapp-1.X.X-X.noarch.deb`	(Debian like systems)
 
 On CentOS install the Metalnx application package, as root, using the command:
 
-    # rpm –ivh emc-metalnx-webapp-1.0-1.noarch.rpm
+    # rpm –ivh emc-metalnx-webapp-1.X.X-X.noarch.rpm
 
 On a Debian-like system install the Metalnx application, as root, using the command:
 
-    # dpkg –i emc-metalnx-webapp-1.0-1.noarch.deb
+    # dpkg –i emc-metalnx-webapp-1.X.X-X.noarch.deb
 
 ## Configure the Metalnx Database 
-
 
 **NOTE: The Metalnx Database MUST be setup prior to starting Metalnx (the Setup Metalnx step).**
 
 The command to setup the database will vary between whether you will use MySQL or PostgreSQL as the Metalnx database. The steps are logically similar.
 
-**Configure using PostgreSQL**
+### Configure PostgreSQL
 
 **1)** Become the user postgres using the command:
 
@@ -52,7 +51,7 @@ The command to setup the database will vary between whether you will use MySQL o
 
     Postgres=# CREATE USER metalnx WITH PASSWORD 'metalnx';
 
-**NOTE:** You can use any database password that you can remember.  The username, `metalnx`, however is fixed.
+*You can use any database password that you can remember.  The username, `metalnx`, however is fixed*.
 
 **4)** Create the database metalnx for metalnx to use.   (The choice of database name `metalnx` is fixed.)
 
@@ -87,13 +86,13 @@ Then, start and enable Postgres:
 	# systemctl start postgresql
 	# systemctl enable postgresql
 
-**Configure using MySQL**
+### Configure using MySQL
 
 **1)** Become the user mysql root user using the command:
 
     # mysql – u root -p
 
-**NOTE:** You will have to provide the MySQL root database password established when MySQL was first setup.
+*You will have to provide the MySQL root database password established when MySQL was first setup.*
 
 **2)** Create the database user metalnx for communication with the database.  (The choice of database name `metalnx` is fixed.) 
 
