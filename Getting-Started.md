@@ -14,14 +14,14 @@ If you want to know what is new in each relase, check out all releases of this p
 
 # Installing Metalnx
 
-**1)** Verify that the Tomcat web server is running using the systemctl command
+1) Verify that the Tomcat web server is running using the systemctl command
 
     systemctl status tomcat
 
-**2)** As root, install the Metalnx application from either the `rpm` or `deb` package built.  The packages will have names similar to:
+2) As root, install the Metalnx application from either the `rpm` or `deb` package built.  The packages will have names similar to:
 
-`emc-metalnx-webapp-1.X.X-X.noarch.rpm`	(CentOS / RHEL like systems)
-`emc-metalnx-webapp-1.X.X-X.noarch.deb`	(Debian like systems)
+    emc-metalnx-webapp-1.X.X-X.noarch.rpm	# (CentOS / RHEL like systems)
+    emc-metalnx-webapp-1.X.X-X.noarch.deb	# (Debian like systems)
 
 On CentOS install the Metalnx application package, as root, using the command:
 
@@ -33,35 +33,35 @@ On a Debian-like system install the Metalnx application, as root, using the comm
 
 ## Configure the Metalnx Database 
 
-**NOTE: The Metalnx Database MUST be setup prior to starting Metalnx (the Setup Metalnx step).**
+*The Metalnx Database MUST be setup prior to starting Metalnx (the Setup Metalnx step).*
 
 The command to setup the database will vary between whether you will use MySQL or PostgreSQL as the Metalnx database. The steps are logically similar.
 
 ### Configure PostgreSQL
 
-**1)** Become the user postgres using the command:
+1) Become the user postgres using the command:
 
     # su – postgres
 
-**2)** Start the utility psql using the command:
+2) Start the utility psql using the command:
 
     # psql
 
-**3)** Create the database user metalnx for communication with the database.  (You can use a different database user name and password, but doing so will require manual edits to the Metalnx configuration files.) 
+3) Create the database user metalnx for communication with the database.  (You can use a different database user name and password, but doing so will require manual edits to the Metalnx configuration files.) 
 
     Postgres=# CREATE USER metalnx WITH PASSWORD 'metalnx';
 
 *You can use any database password that you can remember.  The username, `metalnx`, however is fixed*.
 
-**4)** Create the database metalnx for metalnx to use.   (The choice of database name `metalnx` is fixed.)
+4) Create the database metalnx for metalnx to use.   (The choice of database name `metalnx` is fixed.)
 
     Postgres=# CREATE DATABASE "metalnx";
 
-**5)** Grant the user metalnx accress rights on the Metalnx database
+5) Grant the user metalnx accress rights on the Metalnx database
 
     Postgres=# GRANT ALL PRIVILEGES ON DATABASE "metalnx" TO metalnx;
 
-**6)** Exit the psql utility with the command:
+6) Exit the psql utility with the command:
 
     Postgres=# \q
 
