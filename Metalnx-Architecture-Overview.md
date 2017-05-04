@@ -30,6 +30,7 @@ So, what happens is:
 5. Jargon goes to iRODS asking for all resources it has
 6. When Jargon comes back with the existing resources, `ResourceService` creates a list of resources and return it to `ResourceController`
 7. With the list of resources in hand, `ResourceController` returns a `HTML` document containing this list.
+8. The client (browser) gets this `HTML` document as the response for the `/resources` call and displays it to the user
 
 ### Delete User
 ![Delete User HTTP request](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/metalnx_del_user_call.png)
