@@ -181,5 +181,3 @@ If you encounter a message in the script that reads:
 This message means that the installation script could not restart Tomcat on its own.  You will need to take this action manually using the systemctl command (see below).
 
      # systemctl start tomcat
-
-That's it! Enjoy Metalnx!
