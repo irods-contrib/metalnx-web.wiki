@@ -3,12 +3,7 @@ This document walks you through the creation of a Metalnx Docker Container. Ther
 * You can either run the already built container hosted on [DockerHub][dockerhub-metalnx] or
 * you can build MetaLnx container on your environment and run it locally
 
-## Dependencies
-
-* [Docker 1.9.1][docker]
-* Metalnx source code (specifically the `packaging/docker` folder), (*This is needed if you are building the container locally*)
-* Metalnx `war` file already built (refer to **Metalnx Build Guide**), (*This is needed if you are building the container locally*)
-* Access to the Internet. The container building process needs to get files from the CentOS central repository in order to get the base system running.
+Before going any further, make sure your system meets the dependencies listed for Docker.
 
 ## Docker Service
 For all operations listed below, you need to make sure the Docker service is installed and running on your machine.
