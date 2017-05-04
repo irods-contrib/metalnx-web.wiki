@@ -10,6 +10,8 @@ Ensure you have the Metalnx git repository in your environment. The Metalnx repo
 
 * src
 * packaging
+* docs
+* contrib
 * README
 * LICENSE
 
