@@ -1,5 +1,7 @@
 # Metalnx Architecture Overview
 
+![](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/metalnx_arch.png)
+
 ## Source code
 
 ### emc-metalnx-core
