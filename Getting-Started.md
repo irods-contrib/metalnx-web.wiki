@@ -205,6 +205,13 @@ After the Metalnx database configuration, the script tests whether or not the cr
     * Testing database connection...
     * Database connection successful.
 
+*If you do not have `psycopg2` or `mysqldb` python modules installed in your system, the Metalnx setup script cannot test your database connection. In this case, warning messages will be displayed:*
+
+   No DB connection test modules detected. Skiping DB connection test.
+   Notice that if your DB params are incorrect, Metalnx will not work as expected.
+   To change these parameters, execute the configuration script again.
+
+
 Now, you will be configuring the iRODS parameters to allow Metalnx connect to the grid.
 
     Enter iRODS Host [localhost]:                                             # iRODS machine's hostname. By default, it is localhost
