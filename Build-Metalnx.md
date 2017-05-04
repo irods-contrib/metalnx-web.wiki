@@ -4,7 +4,7 @@ This post guides you through the Metalnx Web compilation pipeline. It explains h
 
 Before going any further, make sure you have installed all [dependencies](https://github.com/Metalnx/metalnx-web/wiki/Dependencies#manual-build) necessary to build Metalnx.
 
-## Metalnx Repository
+# Metalnx Repository
 
 Ensure you have the Metalnx git repository in your environment. The Metalnx repository should be as follows:
 
@@ -15,11 +15,11 @@ Ensure you have the Metalnx git repository in your environment. The Metalnx repo
 * README
 * LICENSE
 
-The `src` folder is where the Metalnx application code is located. `Src` contains all files that will be compiled and, after the compilation, it will also contains the Metalnx web application. 
+The `src` folder is where the Metalnx application code is located. It contains all files that will be compiled and, after the compilation, it will also contains the Metalnx Web application. 
 
-## Metalnx Compilation Pipeline
+# Metalnx Compilation Pipeline
 
-Once you have successfully installed Maven (use the `mvn --version` command to  check that), you can build Metalnx. As Metalnx is a Java, Web-based application, it will be available as a [war](https://docs.oracle.com/cd/E19316-01/820-3748/aduvz/index.html) file at the end of the compilation process. 
+Once you have successfully installed Maven (use the `mvn --version` command to  check that), you can build Metalnx. As a Java, Web-based application, Metalnx will be available as a [war](https://docs.oracle.com/cd/E19316-01/820-3748/aduvz/index.html) file at the end of the compilation process. 
 
 Browse to the Metalnx `src` folder in the repository you cloned from the git repository. Listing the `src` folder content you should see:
 
