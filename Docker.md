@@ -3,7 +3,7 @@ This document walks you through the creation of a Metalnx Docker Container. Ther
 * You can either run the already built container hosted on [DockerHub][dockerhub-metalnx] or
 * you can build MetaLnx container on your environment and run it locally
 
-Before going any further, make sure your system meets the dependencies listed for Docker.
+Before going any further, make sure your system meets the [dependencies](https://github.com/Metalnx/metalnx-web/wiki/Dependencies#docker-container) listed for Docker.
 
 ## Docker Service
 For all operations listed below, you need to make sure the Docker service is installed and running on your machine.
