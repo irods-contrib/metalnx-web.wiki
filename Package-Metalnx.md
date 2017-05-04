@@ -1,5 +1,6 @@
 This post provides you a guideline on how to package Metalnx into `RPM` and `DEB` packages.
 
+**If you have already installed Metalnx following the [Getting Started](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started) notes, this step is not required.**
 
 # Compilation
 Before start packaging anything, make sure you have the Metalnx `war` available. For more information about compiling the Metalnx Web project, check out the [Build Metalnx](https://github.com/Metalnx/metalnx-web/wiki/Build-Metalnx) post in this Wiki.
