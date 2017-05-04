@@ -14,7 +14,11 @@ In Metalnx, there are some key components in the architecure, they are:
 
 ## HTTP Requests Examples
 
+In order to understand a little more about the Metalnx architecure, let's take some HTTP requests and see how all Metalnx components behave when different types of request get to the server.
+
 ### List Resources
+In this example, the client requested the list of all resources available in the grid. This is `HTTP GET` request with no parameters.
+
 ![List Resources HTTP request](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/metalnx_list_resources_call.png)
 
 ### Delete User
