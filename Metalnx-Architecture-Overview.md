@@ -2,15 +2,15 @@
 
 In Metalnx, there are some key components in the architecure, they are: 
 - **Client**:
-   Consumes all services provided by Metalnx. It is a Web browser making requests to the Metalnx server to interact with the iRODS grid.
+   Consumes all services provided by Metalnx. It is a Web browser making requests to the Metalnx server to interact with the iRODS grid
 - **Controller**:
-   Handles all requests coming from clients.
+   Handles all requests coming from clients
 - **Service**:
-   The service layer is responsible for abstracting the database and grid layer from other components. In Metalnx, all functionalities are encapsulated as services.
+   The service layer is responsible for abstracting the database and grid layer from other components. In Metalnx, all functionalities are encapsulated as services
 - **Jargon**:
    Open source library used to interact with iRODS. For more information, check out its [repository](https://github.com/DICE-UNC/jargon/wiki/Jargon-overview)
 - **DAO**:
-   Data Access Object layer. Responsible for interacting with the Metalnx database.
+   Data Access Object layer. Responsible for interacting with the Metalnx database
 
 ![](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/metalnx_arch.png)
 
