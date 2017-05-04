@@ -1,8 +1,8 @@
 # Metalnx Architecture Overview
 
-## emc-metalnx-core
+## Source code
 
-### Packages
+### emc-metalnx-core
 
 #### dao
 Data Access Object package. If, for example, the Metalnx database schema changes, that's where thoses changes will take place. In this package, it is defined all interfaces as well as implementation for the current schema.
@@ -23,11 +23,9 @@ Comparators & Helper classes stay in this package. There are some methods that c
 #### resources
 Under the *resources* folder, we have `xml` files where there is some spring configuration as well as hibernate configuration: DB dialect, username, password, URL and driver name, for example.
 		
-## emc-metalnx-services
+### emc-metalnx-services
 
 This is a Metlanx subproject containing all services that compose our service layer. The service layer is used by our controllers (it will be covered later on) to do a specific job either in iRODS or in the Metalnx database.
-
-### Packages
 
 #### context
 This package contains a class responsible for parsing all credentials from the `*.properties`. It will decode credentials to be able to authenticate against iRODS and DBs like MySQL and PostgreSQL.
@@ -54,10 +52,8 @@ Implementation of services that talk to RMD (Remote Monitor Daemon). For more in
 
 Contains all unit tests corresponding to the service layer.
 
-## emc-metalnx-shared
+### emc-metalnx-shared
 Part of the application that contains functionalities shared by both a rods admin and a rods user. Collections, favorites, file operations (move, copy, etc), shared links, metadata, permission, template are all operations that both admins and users can perform. That is the reason they stay in this subproject.
-
-### Packages
 
 #### controller
 
@@ -81,10 +77,8 @@ Again, a package to keep helper class, but this is a kind of special one. This p
 
 The *resources* folder is where files more related to frontend live. Under the `static` folder we have static files used on the frontend such as `*.css`, `*js`, fonts and images. `views` is the folder that contains HTML files for pages that can be seen by admins and users (for example, collections, metadata, permission, templates and login). `i18n` contains labels used by the app translated in English, French and Portuguese (the default language is English).
 
-## emc-metalnx-ui-admin
+### emc-metalnx-ui-admin
 Part of the app only for rods admins (Dashboard, Group, User, and Resource management).
-	
-### Packages
 
 #### controllers
 Controllers in this package provide access to the Metalnx service layer that can be used only by admins.
@@ -98,10 +92,7 @@ Sync job responsible for synchronizing users & groups between iRODS and the Meta
 #### modelattribute
 Representation of objects that will go on the UI, but only available to admins such as group, user and resource management forms.
 
-## emc-metalnx-ui-user
-Legacy subproject. Everything in this package will be moved to the Shared project.
-
-## emc-metalnx-web
+### emc-metalnx-web
 
 This is the subproject that is the actual Web application of Metalnx. All other subprojects compose the backend side of the app while this one is the application shipped to users.
 
