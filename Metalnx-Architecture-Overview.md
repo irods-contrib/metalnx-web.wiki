@@ -49,7 +49,7 @@ What is happening behind the scenes:
 8. The client (browser) gets this `HTML` document as the response for the `/delete/bob` call and displays it to the user
 
 ### List Templates
-The idea in this example is to show how requests that do not go to iRODS are handled. Templates is a feature created by Metalnx and it is not supported in iRODS. Templates are stored in the Metalnx database instead, but the service layer makes it transparent to the controller.
+The idea in this example is to show how requests that do not go to iRODS are handled. Templates is a feature created by Metalnx and it is not supported by iRODS yet. Templates are stored in the Metalnx database instead, but the service layer makes it transparent to the controller.
 
 ![List Templates HTTP request](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/metalnx_list_templates_call.png)
 
