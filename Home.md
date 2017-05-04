@@ -1,6 +1,6 @@
 ![Metalnx Logo](https://github.com/Metalnx/metalnx-web/blob/revision1/docs/IMAGES/mlx_logo_blue.png)
 
-**Metalnx** is a Web application designed to work alongside the iRODS (integrated Rule-Oriented Data System). It provides a graphical UI that can help simplify most administration, collection management, and metadata management tasks removing the need to memorize the long list of icommands.
+**Metalnx** is a Web application designed to work alongside the [iRODS (Integrated Rule-Oriented Data System)](http://irods.org/). It provides a graphical UI that can help simplify most administration, collection management, and metadata management tasks removing the need to memorize the long list of icommands.
 
 Check out [Getting Started](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started).
 
