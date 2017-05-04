@@ -59,3 +59,5 @@ Once on this application manager page, you can select the `war` file to deploy (
 *This operation may take a few minutes to complete.*
 
 [Tomcat Manager app]: <https://assets.digitalocean.com/articles/tomcat8_1604/manager.png>
+
+*If you want to create `rpm` or `deb` packages for Metalnx, proceed to the [Package Metalnx](https://github.com/Metalnx/metalnx-web/wiki/Package-Metalnx) post.*
