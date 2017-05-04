@@ -181,14 +181,14 @@ The script is organized in steps, so you can easily identify what is changed dur
 
 The first step checks if the `java_devel` package exists in your system. If it does, the script goes to step two:
 
-      Executing config_tomcat_home (2/13)   
+     Executing config_tomcat_home (2/13)   
 
 It asks for the tomcat home directory. Provide the full pathname to the Tomcat home directory. The steps 3 to 6 are automatic, there is no input requried. You can follow what is happenning by reading the output messages.
 
-      Executing config_tomcat_shutdown (3/13)   # Shutdown the tomcat service
-      Executing config_metalnx_package (4/13)   # Checks if any Metalnx package already exists in your environment
-      Executing config_existing_setup (5/13)    # Saves current installed Metalnx configuration, if any
-      Executing config_war_file (6/13)          # Installs the Metalnx WAR file into Tomcat
+     Executing config_tomcat_shutdown (3/13)   # Shutdown the tomcat service
+     Executing config_metalnx_package (4/13)   # Checks if any Metalnx package already exists in your environment
+     Executing config_existing_setup (5/13)    # Saves current installed Metalnx configuration, if any
+     Executing config_war_file (6/13)          # Installs the Metalnx WAR file into Tomcat
 
 The step 7 asks the Metalnx Database configuration parameters, as follows:
 
