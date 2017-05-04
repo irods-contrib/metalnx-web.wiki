@@ -102,8 +102,22 @@ Before running the Metalnx setup script, make sure your iRODS negotiation parama
 By default, iRODS is configured as `CS_NEG_DONT_CARE` in the `core.re` file, which means that the server can use SSL or not to communicate with the client. `CS_NEG_REQUIRE` and `CS_NEG_REFUSE` can be also
 used. `CS_NEG_REQUIRE` means that iRODS will always use SSL communication while `CS_NEG_REFUSE` tells iRODS not to use SSL at all.
 
-If you *do not* want to use any SSL communication, before installing Metalnx we need to set the negotiation type on the grid to `CS_NEG_REFUSE`. If you want to use SSL, you can leave iRODS set to `CS_NEG_DONT_CARE` or 
+### Using SSL
+
+If you want to use SSL, you can leave iRODS set to `CS_NEG_DONT_CARE` or 
 `CS_NEG_REQUIRE`. Metalnx is always set to `CS_NEG_DONT_CARE`, so it will use SSL when required by iRODS.
+
+In other words, your `core.re` file under `/etc/irods` must be either:
+
+    acPreConnect(*OUT) { *OUT="CS_NEG_DONT_CARE"; } 
+
+or
+
+    acPreConnect(*OUT) { *OUT="CS_NEG_REQUIRE"; } 
+
+### No SSL
+
+If you **do not** want to use any SSL communication, before installing Metalnx we need to set the negotiation type on the grid to `CS_NEG_REFUSE`. 
 
 You can change the negotiation paramater in iRODS by either 1) changing the `core.re` file directly or 2) creating a new file and then adding this file to the *rule base set* section in the `server_config` file.
 
@@ -112,6 +126,7 @@ You can change the negotiation paramater in iRODS by either 1) changing the `cor
 Open the `core.re` file under `/etc/irods/` and replace 
 
     acPreConnect(*OUT) { *OUT="CS_NEG_DONT_CARE"; } 
+
 with 
 
     acPreConnect(*OUT) { *OUT="CS_NEG_REFUSE"; }
