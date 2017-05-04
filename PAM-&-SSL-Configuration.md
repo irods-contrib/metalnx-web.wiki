@@ -4,8 +4,6 @@ There are few different ways to use SSL with our without PAM in your system:
 
 ![](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/mlx-ssl-config.png)
 
-
-
 ## iRODS
 
 In this section, we provide a quick guide on how to configure iRODS with SSL. If you want more information about it, we encourage you to check out this [SSL and PAM presentation](http://slides.com/irods/ugm2016-ssl-and-pam#/) by iRODS.
@@ -113,7 +111,7 @@ This *bob* user still needs to be added to the iRODS database (no need to set a 
 
     $ iadmin mkuser bob rodsuser
 
-The following instructions are only necessary if you want to use a command line to interact with iRODS. Metalnx does not require any of the following changes.
+*The following instructions are only necessary **if you want to use a command line to interact with iRODS**. Metalnx does not require any of the following changes*.
 
 Modify the `irods_environment.json` file on the client to use PAM as the authentication scheme:
 
