@@ -12,9 +12,9 @@ In case you want older versions of the microservices, all binary packages are ho
 # Releases
 If you want to know what is new in each relase, check out all releases of this project [here](https://github.com/Metalnx/metalnx-web/releases).
 
-# Installing Metalnx
+# Install Metalnx
 
-## Configure the Metalnx Database 
+## Configure Database 
 The command to setup the database will vary between whether you will use MySQL or PostgreSQL as the Metalnx database. The steps are logically similar.
 
 ### PostgreSQL
