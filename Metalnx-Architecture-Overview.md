@@ -10,7 +10,17 @@ In Metalnx, there are some key components in the architecure, they are:
 - **DAO**:
    Data Access Object layer. Responsible for interacting with the Metalnx database
 
-![](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/metalnx_arch.png)
+![Metalnx Architecture](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/metalnx_arch.png)
+
+## HTTP Requests Examples
+
+![List Resources HTTP request](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/metalnx_list_resources_call.png)
+
+![Delete HTTP request](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/metalnx_del_user_call.png)
+
+![List Templates HTTP request](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/metalnx_list_templates_call.png)
+
+
 
 ## Source code
 
