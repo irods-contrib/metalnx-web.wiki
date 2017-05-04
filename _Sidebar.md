@@ -1,6 +1,7 @@
 - [Home](https://github.com/Metalnx/metalnx-web/wiki)
 - [Dependencies](https://github.com/Metalnx/metalnx-web/wiki/Dependencies)
-    - [Docker Dependencies](https://github.com/Metalnx/metalnx-web/wiki/Dependencies#docker-dependencies)
+    - [Web Application](https://github.com/Metalnx/metalnx-web/wiki/Dependencies#web-application)
+    - [Docker Container](https://github.com/Metalnx/metalnx-web/wiki/Dependencies#docker-container)
 - [Getting Started](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started)
     - [Before Installation](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started#before-installation)
     - [Download Binary Packages](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started#download-binary-packages)
