@@ -14,26 +14,6 @@ If you want to know what is new in each relase, check out all releases of this p
 
 # Installing Metalnx
 
-1) Verify that the Tomcat web server is running using the systemctl command
-
-    systemctl status tomcat
-
-2) As root, install the Metalnx application from either the `rpm` or `deb` package built.  The packages will have names similar to:
-
-    emc-metalnx-webapp-1.X.X-X.noarch.rpm	# (CentOS / RHEL like systems)
-    emc-metalnx-webapp-1.X.X-X.noarch.deb	# (Debian like systems)
-
-On CentOS install the Metalnx application package, as root, using the command:
-
-```
-# rpm –ivh emc-metalnx-webapp-1.X.X-X.noarch.rpm
-```
-
-On a Debian-like system install the Metalnx application, as root, using the command:
-```
-# dpkg –i emc-metalnx-webapp-1.X.X-X.noarch.deb
-```
-
 ## Configure the Metalnx Database 
 
 *The Metalnx Database must be setup prior to starting Metalnx (the Setup Metalnx step).*
@@ -153,3 +133,20 @@ new entry to the `rule_base_set` section. It should look like:
 ```
 
 **Just remember that once you modify this negotiation parameter to `CS_NEG_REFUSE` iRODS will never use SSL. If this is not the desired behaviour, check out the iRODS [documentation](https://docs.irods.org) to set up a grid with SSL.**
+
+### Package installation
+As `root`, install the Metalnx application from either the `rpm` or `deb` packages.  These packages will have names similar to:
+
+    emc-metalnx-webapp-X.X.X-X.noarch.rpm	# (CentOS / RHEL like systems)
+    emc-metalnx-webapp-X.X.X-X.noarch.deb	# (Debian like systems)
+
+On CentOS install the Metalnx application package, as `root`, using the command:
+
+```
+# rpm –ivh emc-metalnx-webapp-1.X.X-X.noarch.rpm
+```
+
+On a Debian-like system install the Metalnx application, as `root`, using the command:
+```
+# dpkg –i emc-metalnx-webapp-1.X.X-X.noarch.deb
+```
