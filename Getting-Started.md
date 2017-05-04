@@ -97,7 +97,7 @@ Exit the `mysql` utility with the command:
 
 ## Setup iRODS Negotiation
 
-Before running the Metalnx set up script, you need to make sure your iRODS negotiation paramaters are correct.
+Before running the Metalnx setup script, make sure your iRODS negotiation paramaters are correct.
 
 By default, iRODS is configured as `CS_NEG_DONT_CARE` in the `core.re` file, which means that the server can use SSL or not to communicate with the client. `CS_NEG_REQUIRE` and `CS_NEG_REFUSE` can be also
 used. `CS_NEG_REQUIRE` means that iRODS will always use SSL communication while `CS_NEG_REFUSE` tells iRODS not to use SSL at all.
