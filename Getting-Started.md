@@ -24,26 +24,26 @@ Become the user `postgres` using the command:
 # su – postgres
 ```
 
-2) Start the utility `psql` using the command:
+Start the utility `psql` using the command:
 ```
 # psql
 ```
 
-3) Create the database user `metalnx` for communication with the database.  (You can use a different database user name and password, but doing so will require manual edits to the Metalnx configuration files.) 
+Create the database user `metalnx` for communication with the database.  (You can use a different database user name and password, but doing so will require manual edits to the Metalnx configuration files.) 
 
     Postgres=# CREATE USER metalnx WITH PASSWORD 'metalnx';
 
 *You can use any database password that you can remember.  The username, `metalnx`, however is fixed*.
 
-4) Create the database called `metalnx` for the Metalnx application to use.
+Create the database called `metalnx` for the Metalnx application to use.
 
     Postgres=# CREATE DATABASE "metalnx";
 
-5) Grant the user `metalnx` accress rights on the Metalnx database:
+Grant the user `metalnx` accress rights on the Metalnx database:
 
     Postgres=# GRANT ALL PRIVILEGES ON DATABASE "metalnx" TO metalnx;
 
-6) Exit the `psql` utility with the command:
+Exit the `psql` utility with the command:
 
     Postgres=# \q
 
