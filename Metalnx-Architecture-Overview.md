@@ -4,7 +4,7 @@ In Metalnx, there are some key components in the architecure, they are:
 - **Client**:
    Consumes all services provided by Metalnx. It is a Web browser making requests to the Metalnx server to interact with the iRODS grid.
 - **Controller**:
-   Handles all requests coming from the clients.
+   Handles all requests coming from clients.
 - **Service**:
    The service layer is responsible for abstracting the database and grid layer from other components. In Metalnx, all functionalities are encapsulated as services.
 - **Jargon**:
