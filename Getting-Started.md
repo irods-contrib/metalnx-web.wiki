@@ -296,5 +296,5 @@ By now, Metalnx should be fully operational.
 
 After installing Metalnx, we strongly recommend the installation of two other tools: *Remote Monitor Daemon (RMD)* and *Metalnx Microservices*. These tools provide information on storage usage and server status on the Dashboard and the Server Details page.
 
-- **[RMD](https://github.com/Metalnx/metalnx-rmd/):**  The Metalnx RMD is a small, lightweight daemon that provides basic availability information of each server in the iRODS grid which allows Metalnx to report on the overall health of the grid.  
+- **[RMD](https://github.com/Metalnx/metalnx-rmd/):**  Small, lightweight daemon that provides basic availability information of each server in the iRODS grid which allows Metalnx to report on the overall health of the grid.  
 - **[Metalnx Microservices](https://github.com/Metalnx/metalnx-msi/):**  Metalnx provides microservices that automatically extract metadata when uploading files to iRODS via Metalnx.
