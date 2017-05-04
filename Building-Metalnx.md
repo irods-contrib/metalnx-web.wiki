@@ -2,7 +2,7 @@ This post guides you through the Metalnx Web compilation pipeline. It explains h
 
 Before going any further, make sure you have installed all [dependencies](https://github.com/Metalnx/metalnx-web/wiki/Dependencies#manual-build) necessary to build Metalnx.
 
-##Metalnx Repository
+## Metalnx Repository
 
 Ensure you have the Metalnx git repository in your environment. The Metalnx repository should be as follows:
 
@@ -12,10 +12,6 @@ Ensure you have the Metalnx git repository in your environment. The Metalnx repo
 * LICENSE
 
 The `src` folder is where the Metalnx application code is located. `Src` contains all files that will be compiled and, after the compilation, it will also contains the Metalnx web application. 
-
-> The `README` and `LICENSE` files contains general and legal information about Metalnx, respectively.
->  
-> Packaging is the folder where RPM and DEB configuration scripts live. They are used to create the Metalnx `.rpm` and `deb` packages. 
 
 ## Metalnx Compilation Pipeline
 
