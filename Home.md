@@ -21,11 +21,6 @@ For **rodsuser** users:
 - **Metadata Management:** Add, edit, & remove metadata tags in via the collection management page.
 - **Metadata Templates:** Define templates with multiple metadata tags and default values.  Apply the template across one or many files from the Collection Management page.
 
-Other Tools:
-
-- **[Remote Monitor Daemon (RMD)](https://github.com/Metalnx/metalnx-rmd/):**  The Metalnx RMD is a small, lightweight daemon which is installed (via `rpm` or `deb` package) on each iCAT and resource server in the grid.  Metalnx RMD provides, on demand, basic availability information of each server in the iRODS grid which allows Metalnx to report on the overall health of the grid.  
-- **[Metalnx microservices](https://github.com/Metalnx/metalnx-msi/):**  Metalnx provides a collection of iRODS microservices which will automatically extract and add to the ICAT embedded metadata in files uploaded to iRODS via Metalnx. **These microservices are not required in order for Metalnx to work, but if you want to use metadata extraction you must install the [Metalnx MSI package](https://github.com/Metalnx/metalnx-msi/wiki).**. The microservices are provided as `rpm` or `deb` packages.  They must be installed in the microservices directory on each iRODS server in the grid in order for the functionality to work.
-
 Check out [Getting Started](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started).
 
 If you have any problems with Metalnx, check out [Troubleshooting](https://github.com/Metalnx/metalnx-web/wiki/Troubleshooting).
