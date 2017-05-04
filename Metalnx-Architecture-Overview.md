@@ -33,7 +33,20 @@ So, what happens is:
 8. The client (browser) gets this `HTML` document as the response for the `/resources` call and displays it to the user
 
 ### Delete User
+This second case examplifies a request to the Metalnx with a parameter.
+
 ![Delete User HTTP request](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/metalnx_del_user_call.png)
+
+What is happening behving the scenes: 
+
+1. The client make a request to `/delete/bob` asking Metalnx to delete the user **bob**
+2. The Metalnx server gets the request. Request handling is done by the Controller layer - in this case, the `UserController`
+3. `UserController` calls the service layer (more specifically, the `UserService`) to delete **bob**
+4. `UserService` asks Jargon to delete **bob**
+5. Jargon goes to iRODS asking to delete **bob**
+6. The user is removed from the iRODS catalog, Jargon comes back with with a successful deletion, then `UserService` returns to `UserController` saying that **bob** was removed successfully
+7. Knowing that **bob** was removed with no issues, `UserController` returns a `HTML` document with a positive feedback message for the delete operation.
+8. The client (browser) gets this `HTML` document as the response for the `/delete/bob` call and displays it to the user
 
 ### List Templates
 ![List Templates HTTP request](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/metalnx_list_templates_call.png)
