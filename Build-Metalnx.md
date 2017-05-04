@@ -54,33 +54,8 @@ There are few different ways to deploy `war` files in a Tomcat instance. In this
 
 ![Tomcat Manager app]
 
-Once on this application manager page, you can select the `war` file to deploy (under the *Deploy*) section, find the `emc-metalnx-web.war` from above on your file system, select it, and click deploy. 
+Once on this application manager page, you can select the `war` file to deploy (under the *Deploy*) section, find `emc-metalnx-web.war` on your file system, select it, and click deploy. 
 
 *This operation may take a few minutes to complete.*
-
-# Building the RPM and DEB packages
-
-Return to the root of the Metalnx repository you build Metalnx from (`<your repository directory>/metalnx-web`), you will see a folder called `packaging`. This folder contains all scripts and configuration files necessary to create both RPM and DEB packages.
-
-Metalnx provides a script for RPM package creation and another script for DEB package creation. Both scripts take two input parameters. The first parameter specifies which version of Metalnx the RPM package refers, currently it should be 1.0. The second parameter specifies the number of the current build. If you are building Metalnx for the first time, it should be 1.  You can increment this second (pass) number with each build you make for tracking purposes.
-
-### RPM
-
-Under `metalnx-web/packaging/rpm` is the file `emc-metalnx-webapp.spec` file which tells rpm-build how to build the Metalnx RPM package and a file list for all the binaries that get included in the package. 
-
-To create the package use the script `create_rpm_package.sh` located at `metalnx-web/packaging/scripts`. This script was uses a environment variable, WORKSPACE, to track where the top level directory for the build is.  This variable must be set prior to using this script.  An example on how to create a RPM package using this script is:
-
-    $ WORKSPACE=$(pwd) ./packaging/scripts/create_rpm_package.sh 1.0 1
-
-
-When the script is finished you will have an `.rpm` packaged named `emc-metalnx-webapp-1.0-1.noarch.rpm`  ready for deployment.  This will will be located at `~/rpmbuild/noarch`. 
-
-### DEB
-
-Under `metalnx-web/packaging/deb/DEBIAN` is a `control` file. This file is used to create the Metalnx DEB package. The DEB creation script is `create_deb_package.sh` located at `metalnx-web/packaging/scripts`. This script was uses a environment variable, WORKSPACE, to track where the top level directory for the build is.  This variable must be set prior to using this script.  An example on how to create a DEB package using this script is:
-
-    $ WORKSPACE=$(pwd) ./packaging/scripts/create_rpm_package.sh 1.0 1
-
-After the script is done, you will have a file named `emc-metalnx-webapp-1.0-1.deb`  ready for deployment.  This will will be located at `/tmp/emc-tmp/emc-metalnx-webapp-1.0-1.deb`. 
 
 [Tomcat Manager app]: <https://assets.digitalocean.com/articles/tomcat8_1604/manager.png>
