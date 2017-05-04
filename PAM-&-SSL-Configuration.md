@@ -1,5 +1,11 @@
 This post explains how to configure Metalnx to work with an iRODS grid set up to use SSL and PAM.
 
+This image shows how SSL and PAM can be configured in your system:
+
+![](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/mlx-ssl-config.png)
+
+
+
 ## iRODS
 
 In this section, we provide a quick guide on how to configure iRODS with SSL. If you want more information about it, we encourage you to check out this [SSL and PAM presentation](http://slides.com/irods/ugm2016-ssl-and-pam#/) by iRODS.
