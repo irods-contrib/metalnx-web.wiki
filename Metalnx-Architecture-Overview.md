@@ -45,7 +45,7 @@ What is happening behind the scenes:
 4. `UserService` asks Jargon to delete **bob**
 5. Jargon goes to iRODS asking to delete **bob**
 6. The user is removed from the iRODS catalog, Jargon comes back with with a successful deletion, then `UserService` returns to `UserController` saying that **bob** was removed successfully
-7. Knowing that **bob** was removed with no issues, `UserController` returns a `HTML` document with a positive feedback message for the delete operation.
+7. Knowing that **bob** was removed with no issues, `UserController` returns a `HTML` document with a positive feedback message for the delete operation
 8. The client (browser) gets this `HTML` document as the response for the `/delete/bob` call and displays it to the user
 
 ### List Templates
