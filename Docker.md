@@ -5,6 +5,8 @@ This document walks you through the creation of a Metalnx Docker Container. Ther
 
 Before going any further, make sure your system meets the [dependencies](https://github.com/Metalnx/metalnx-web/wiki/Dependencies#docker-container) listed for Docker.
 
+*The Metalnx Docker Container is just another way to deploy Metalnx in your infrastructure. If you do not want to use Docker or you are not familiar with it, take a look at the [Getting Started](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started) post to check how to install Metalnx in another way.*
+
 ## Docker Service
 For all operations listed below, you need to make sure the Docker service is installed and running on your machine.
 
