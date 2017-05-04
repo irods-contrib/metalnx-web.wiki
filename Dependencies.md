@@ -1,3 +1,5 @@
+## Web Application
+
 The Metalnx Web application depends on:
 
 - Java 1.8 or higher
@@ -16,7 +18,7 @@ There are two packages used by the Metalnx setup script: `pyscopg2` for PostgreS
 	# apt-get install python-psycopg2    # PostgreSQL
 	# apt-get install python-mysqldb     # MySQL
 
-## Docker Dependencies
+## Docker Container
 
 * [Docker 1.9.1](https://www.docker.com/)
 * Metalnx source code (specifically the `packaging/docker` folder), (*This is needed if you are building the container locally*)
