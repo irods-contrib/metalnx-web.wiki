@@ -7,8 +7,8 @@ Return to the root of the Metalnx repository you build Metalnx from (`<your repo
 
 Metalnx provides a script for `rpm` package creation and another script for `deb` package creation. Both scripts take two input parameters:
 
-1. The first parameter specifies which version of Metalnx the RPM package refers, currently it should be 1.1.1 or higher. 
-2. The second parameter specifies the number of the current build. If you are building Metalnx for the first time, it should be 1.  You can increment this second (pass) number on each build.
+1. Version number - specifies which version of Metalnx the RPM package refers, currently it should be 1.1.1 or higher. 
+2. Build number - It specifies the number of the current build. If you are building Metalnx for the first time, it should be 1.  You can increment this second (pass) number on each build.
 
 ## `rpm`
 
