@@ -290,6 +290,8 @@ This message means that the installation script could not restart Tomcat on its 
 
      # systemctl start tomcat
 
+By now, Metalnx should be fully operational.
+
 # Other Tools
 
 - **[Remote Monitor Daemon (RMD)](https://github.com/Metalnx/metalnx-rmd/):**  The Metalnx RMD is a small, lightweight daemon which is installed (via `rpm` or `deb` package) on each iCAT and resource server in the grid.  Metalnx RMD provides, on demand, basic availability information of each server in the iRODS grid which allows Metalnx to report on the overall health of the grid.  
