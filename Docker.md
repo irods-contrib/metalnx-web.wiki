@@ -42,9 +42,11 @@ The Metalnx container is hosted on DockerHub under the **metalnx** account. You 
     -e IRODS_ZONE="<IRODS_ZONE_NAME>" \
     -e IRODS_USER="<IRODS_ADMIN_USERNAME>" \
     -e IRODS_PASS="<IRODS_ADMIN_PASSWORD>" \
-    metalnx/metalnx-web:1.0-latest
+    metalnx/metalnx-web:1.1.0-latest
     
 *The command line above assumes your Docker container in running in an environment which supports DNS.  If you are running in an environment without DNS see the **Troubleshooting** section below for instructions on how to add custom hostnames to this command.*
+
+You can check all Metalnx containers at [DockerHub](https://hub.docker.com/r/metalnx/metalnx-web/tags/).
 
 ## Building and Running the Container Locally
 In order to build the Metalnx container, you need to **cd** to your `packaging/docker` directory:
