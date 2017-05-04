@@ -14,6 +14,7 @@
         - [Package Installation](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started#package-installation)
         - [Setup Metalnx](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started#setup-metalnx)
 - [PAM & SSL Configuration](https://github.com/Metalnx/metalnx-web/wiki/PAM-&-SSL-Configuration)
+- [Troubleshooting](https://github.com/Metalnx/metalnx-web/wiki/Troubleshooting)
 - [Development Workflow](https://github.com/Metalnx/metalnx-web/wiki/Development-Workflow)
 - [Metalnx Architecture Overview](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture-Overview)
     - [emc-metalnx-core](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture-Overview#emc-metalnx-core)
