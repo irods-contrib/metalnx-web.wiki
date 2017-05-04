@@ -25,11 +25,14 @@ If you want to know what is new in each relase, check out all releases of this p
 
 On CentOS install the Metalnx application package, as root, using the command:
 
-    # rpm –ivh emc-metalnx-webapp-1.X.X-X.noarch.rpm
+```
+# rpm –ivh emc-metalnx-webapp-1.X.X-X.noarch.rpm
+```
 
 On a Debian-like system install the Metalnx application, as root, using the command:
-
-    # dpkg –i emc-metalnx-webapp-1.X.X-X.noarch.deb
+```
+# dpkg –i emc-metalnx-webapp-1.X.X-X.noarch.deb
+```
 
 ## Configure the Metalnx Database 
 
@@ -46,7 +49,7 @@ The command to setup the database will vary between whether you will use MySQL o
 
 2) Start the utility psql using the command:
 ```
-    # psql
+# psql
 ```
 
 3) Create the database user metalnx for communication with the database.  (You can use a different database user name and password, but doing so will require manual edits to the Metalnx configuration files.) 
@@ -71,8 +74,10 @@ Some extra configuration may be needed for Metalnx to be able to authenticate co
 
 Open the Postgres HBA configuration file:
 
-	# vim /var/lib/pgsql/data/pg_hba.conf
-	
+```
+# vim /var/lib/pgsql/data/pg_hba.conf
+```
+
 Find the lines that look like this, near the bottom of the file:
 
 	host    all             all             127.0.0.1/32            ident
@@ -84,15 +89,16 @@ Replace *ident* with *md5* or *trust*:
 	host    all             all             ::1/128                 md5
 
 Then, start and enable Postgres:
-
-	# systemctl start postgresql
-	# systemctl enable postgresql
-
+```
+# systemctl start postgresql
+# systemctl enable postgresql
+```
 ### Configure using MySQL
 
 1) Become the user mysql root user using the command:
-
-    # mysql – u root -p
+```
+# mysql – u root -p
+```
 
 *You will have to provide the MySQL root database password established when MySQL was first setup.*
 
