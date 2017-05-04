@@ -33,8 +33,6 @@ Create the database user `metalnx` for communication with the database.
 
     Postgres=# CREATE USER metalnx WITH PASSWORD 'metalnx';
 
-*You can use any database password that you can remember.  The username, `metalnx`, however is fixed*.
-
 Create the database called `metalnx` for the Metalnx application to use.
 
     Postgres=# CREATE DATABASE "metalnx";
