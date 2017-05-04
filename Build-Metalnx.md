@@ -50,7 +50,7 @@ When build is completed, you will get a **BUILD SUCCESS** message. Now, the Meta
 
 With the `emc-metalnx-web.war` file in hand, it is easy to deploy it in on an Apache Tomcat server. 
 
-There are few different ways to deploy `war` files in a Tomcat instance. In this tutorial, we will deploy Metalnx through the Tomcat Manager App (available at `http://{your-tomcat-host}:{your-tomcat-port}/manager/html`).
+There are few different ways to deploy `war` files in a Tomcat instance. In this tutorial, we will deploy Metalnx through the Tomcat Manager App available at `http://{your-tomcat-host}:{your-tomcat-port}/manager/html`.
 
 ![Tomcat Manager app]
 
