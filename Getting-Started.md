@@ -70,28 +70,28 @@ Then, start and enable Postgres:
 ```
 ### MySQL
 
-1) Become the mysql root user using the command:
+Become the mysql `root` user using the command:
 ```
 # mysql – u root -p
 ```
 
-2) Create the database user `metalnx` for communication with the database.
+Create the database user `metalnx` for communication with the database.
 
     mysql> CREATE USER ‘metalnx’@’<HOSTNAME>’ IDENTIFIED BY ‘metalnx’;
 
-3) Create the database called `metalnx` for the Metalnx application to use.
+Create the database called `metalnx` for the Metalnx application to use.
 
     mysql> CREATE DATABASE metalnx;
 
-4) Grant the user `metalnx` accress rights on the Metalnx database:
+Grant the user `metalnx` accress rights on the Metalnx database:
 
     mysql> GRANT ALL PRIVILEGES ON * . * TO ‘metalnx’@’<HOSTNAME>’;
 
-5) Now reload the privileges so they take effect:
+Now reload the privileges so they take effect:
 
     mysql> FLUSH PRIVILIGES:
 
-6) Exit the `mysql` utility with the command:
+Exit the `mysql` utility with the command:
 
     mysql> quit;
 
