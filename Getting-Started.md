@@ -205,7 +205,7 @@ After the Metalnx database configuration, the script tests whether or not the cr
     * Testing database connection...
     * Database connection successful.
 
-*If you do not have `psycopg2` or `mysqldb` python modules installed in your system, the Metalnx setup script cannot test your database connection. In this case, warning messages will be displayed:*
+*If you do not have `psycopg2` or `mysqldb` python modules installed in your system, the Metalnx setup script cannot test your database connection. In this case, warning messages will be displayed, but the setup will continue:*
 
     No DB connection test modules detected. Skiping DB connection test.
     Notice that if your DB params are incorrect, Metalnx will not work as expected.
