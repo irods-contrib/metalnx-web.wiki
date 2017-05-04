@@ -27,7 +27,6 @@ Browse to the Metalnx `src` folder in the repository you cloned from the git rep
     emc-metalnx-services
     emc-metalnx-shared
     emc-metalnx-ui-admin
-    emc-metalnx-ui-user
     emc-metalnx-web
     pom.xml
 
@@ -35,19 +34,19 @@ Under the source folder run the following command for a quickstart:
 
     $ mvn clean generate-sources package -Ppreprod -Dmaven.test.skip=true 
 
-### Understanding the *mvn* command:
+## Understanding the *mvn* command:
 
-Maven is based around the central concept of a [build lifecycle](https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html). The *clean* phase cleans the project's working directory, *generate-sources* generates source code for inclusion in compilation, *package* takes the compiled code and package it in its distribution format, in this case the format is `.war`.
+Maven is based around the central concept of a [build lifecycle](https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html). The *clean* phase cleans the project's working directory, *generate-sources* generates source code for inclusion in compilation, *package* takes the compiled code and package it in its distribution format, in this case the format is `war`.
 
 You do not have to worry about downloading any dependencies. Maven will take care of that for you. Any other package that Metalnx requires will be downloaded from the [Maven repository](http://mvnrepository.com/). 
 
-After downloading all dependencies, Maven will build all Metalnx subprojects in the following order: *emc-metalnx-core*, *emc-metalnx-services*, *emc-metalnx-shared*, *emc-metalnx-ui-admin*, *emc-metalnx-ui-user* and *emc-metalnx-web*.
+After downloading all dependencies, Maven will build all Metalnx subprojects in the following order: *emc-metalnx-core*, *emc-metalnx-services*, *emc-metalnx-shared*, *emc-metalnx-ui-admin* and *emc-metalnx-web*.
 
-### Finding the WAR file
+## Finding the WAR file
 
 When the build is completed, you will get a "BUILD SUCCESS" message. Now, the Metalnx WAR file exists and it is ready to be deployed. The WAR file is named `emc-metalnx-web.war` and it can be found under `metalnx-web/emc-metalnx-web/target`.
 
-### Deploying the Metalnx WAR file
+## Deploying the Metalnx WAR file
 
 With the `emc-metalnx-web.war` file in hands, it is easy to deploy it in on an Apache Tomcat server. There are few different ways to deploy WAR files in a Tomcat instance. In this tutorial, we will deploy Metalnx through the Tomcat Manager App (available at `http://{your-tomcat-host}:{your-tomcat-port}/manager/html`).
 
@@ -55,9 +54,9 @@ With the `emc-metalnx-web.war` file in hands, it is easy to deploy it in on an A
 
 Once on this application manager page, you can select the `war` file to deploy (under the *Deploy*) section, find the `emc-metalnx-web.war` from above on your file system, select it, and click deploy. 
 
-**NOTE:** This operation may take a few minutes to complete. 
+*This operation may take a few minutes to complete.*
 
-## Building the RPM and DEB packages
+# Building the RPM and DEB packages
 
 Return to the root of the Metalnx repository you build Metalnx from (`<your repository directory>/metalnx-web`), you will see a folder called `packaging`. This folder contains all scripts and configuration files necessary to create both RPM and DEB packages.
 
