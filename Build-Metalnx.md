@@ -1,6 +1,6 @@
 This post guides you through the Metalnx Web compilation pipeline. It explains how to build Metalnx Web from scratch.
 
-**If you have already installed Metalnx microservices following the [Getting Started](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started) notes, this step is not required.**
+**If you have already installed Metalnx following the [Getting Started](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started) notes, this step is not required.**
 
 Before going any further, make sure you have installed all [dependencies](https://github.com/Metalnx/metalnx-web/wiki/Dependencies#manual-build) necessary to build Metalnx.
 
