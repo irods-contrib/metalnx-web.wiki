@@ -232,7 +232,10 @@ After the iRODS configuration step, the script checks if it is necessary to rest
 The next step is related to HTTPS configuration. 
  
     Executing config_set_https (10/13)
- 
+    Do you want to enable HTTPS on Tomcat and Metalnx? [Y/n]:  
+
+If you respond *n* Tomcat and Metalnx will be setup to respond to `http` protocol on port 8080. If you press *Y* or *y* it will configure Tomcat to use `https` for its connections on port 8443.
+
 The 11th step asks you to confirm if all params you set for both iRODS and the Metalnx database are correct.
 
     Executing config_confirm_props (11/13)
@@ -278,14 +281,6 @@ If everything is successfull, the script shows where to access Metalnx:
     
     For further information and help, refer to:
         https://github.com/Metalnx/metalnx-web
-
-Follow these actions the following question will be asked.
-
-    Do you want to enable HTTPS on Tomcat and Metalnx? [Y/n]:  
-
-If you respond “n” Tomcat and Metalnx will be setup to respond to http protocol on port 8080. If you press “Y” or ‘y’ it will configure Tomcat to use SSL encryption (https) for its connections on port 8443.
-
-**Note:** If you answer “Y” (the default) Tomcat and Metalnx will be setup to respond only using the https protocol on port 8443.  
 
 If you encounter a message in the script that reads:
 
