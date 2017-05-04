@@ -115,6 +115,8 @@ or
 
     acPreConnect(*OUT) { *OUT="CS_NEG_REQUIRE"; } 
 
+For more information about SSL configuration in Metalnx, check out the [PAM & SSL Configuration](https://github.com/Metalnx/metalnx-web/wiki/PAM-&-SSL-Configuration) post on this Wiki.
+
 ### No SSL
 
 If you **do not** want to use any SSL communication, before installing Metalnx we need to set the negotiation type on the grid to `CS_NEG_REFUSE`. 
