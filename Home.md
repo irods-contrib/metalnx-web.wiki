@@ -4,6 +4,8 @@
 
 Check out [Getting Started](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started).
 
+If you have any problems with Metalnx, check out [Troubleshooting](https://github.com/Metalnx/metalnx-web/wiki/Troubleshooting).
+
 ### License
 
 Copyright © 2015-17 EMC Corporation.
