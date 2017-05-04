@@ -17,6 +17,7 @@
 - [Troubleshooting](https://github.com/Metalnx/metalnx-web/wiki/Troubleshooting)
 - [Development Workflow](https://github.com/Metalnx/metalnx-web/wiki/Development-Workflow)
 - [Metalnx Architecture](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture)
+    - [Overview](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture#overview)
     - [HTTP Requests Examples](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture-Overview#http-requests-examples)
     - [Source Code](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture-Overview#source-code)
        - [emc-metalnx-core](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture-Overview#emc-metalnx-core)
