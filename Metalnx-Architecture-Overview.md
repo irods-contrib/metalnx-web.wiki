@@ -25,7 +25,7 @@ So, what happens is:
 
 1. The client makes a request to `/resources` asking for all resources
 2. The Metalnx server gets the request. Request handling is done by the Controller layer - in this case, `ResourceController`
-3. `ResourceController` calls the service layer (more specifically, the `ResourceService`) to retrieve the list of all resources
+3. `ResourceController` calls the service layer (more specifically, `ResourceService`) to retrieve the list of all resources
 4. `ResourceService` asks Jargon to find all resources
 5. Jargon goes to iRODS asking for all resources it has
 6. When Jargon comes back with the existing resources, `ResourceService` creates a list of resources and return it to `ResourceController`
@@ -41,7 +41,7 @@ What is happening behind the scenes:
 
 1. The client makes a request to `/delete/bob` asking Metalnx to delete the user **bob**
 2. The Metalnx server gets the request. Request handling is done by the Controller layer - in this case, `UserController`
-3. `UserController` calls the service layer (more specifically, the `UserService`) to delete **bob**
+3. `UserController` calls the service layer (more specifically, `UserService`) to delete **bob**
 4. `UserService` asks Jargon to delete **bob**
 5. Jargon goes to iRODS asking to delete **bob**
 6. The user is removed from the iRODS catalog, Jargon comes back with with a successful deletion, then `UserService` returns to `UserController` saying that **bob** was removed successfully
@@ -49,7 +49,19 @@ What is happening behind the scenes:
 8. The client (browser) gets this `HTML` document as the response for the `/delete/bob` call and displays it to the user
 
 ### List Templates
+The idea in this example is to show how requests that do not go to iRODS are handled. Templates is a feature created by Metalnx and it is not supported in iRODS. Templates are stored in the Metalnx database instead, but the service layer makes it transparent to the controller.
+
 ![List Templates HTTP request](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/metalnx_list_templates_call.png)
+
+1. The client makes a request to `/templates/` asking Metalnx for all templates
+2. The Metalnx server gets the request. Request handling is done by the Controller layer - in this case, `TemplateController`
+3. `TemplateController` calls the service layer (more specifically, `TemplateService`) to get the list of all existing templates
+4. `TemplateService` asks the `DAO` layer to find all *public* and *private* templates (more specifically, `TemplateDao`)
+5. TemplateDao queries the Metalnx database to retrieve the list of *public* templates
+5. TemplateDao queries the Metalnx database to retrieve the list of *private* templates that the user owns
+6. `TemplateService` gets all *public* and *private* templates and return them to `TemplateController`
+7. `TemplateController` then creates an HTML document containing a list of templates that the user can see
+8. The client (browser) gets this `HTML` document as the response for the `/templates/` call and displays it to the user
 
 ## Source code
 
