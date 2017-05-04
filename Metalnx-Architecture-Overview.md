@@ -24,7 +24,7 @@ In this example, the client requested the list of all resources available in the
 So, what happens is: 
 
 1. The client makes a request to `/resources` asking for all resources
-2. The Metalnx server gets the request. Request handling is done by the Controller layer - in this case, the `ResourceController`
+2. The Metalnx server gets the request. Request handling is done by the Controller layer - in this case, `ResourceController`
 3. `ResourceController` calls the service layer (more specifically, the `ResourceService`) to retrieve the list of all resources
 4. `ResourceService` asks Jargon to find all resources
 5. Jargon goes to iRODS asking for all resources it has
@@ -40,7 +40,7 @@ This second case exemplifies a request to the Metalnx with a parameter.
 What is happening behind the scenes: 
 
 1. The client makes a request to `/delete/bob` asking Metalnx to delete the user **bob**
-2. The Metalnx server gets the request. Request handling is done by the Controller layer - in this case, the `UserController`
+2. The Metalnx server gets the request. Request handling is done by the Controller layer - in this case, `UserController`
 3. `UserController` calls the service layer (more specifically, the `UserService`) to delete **bob**
 4. `UserService` asks Jargon to delete **bob**
 5. Jargon goes to iRODS asking to delete **bob**
