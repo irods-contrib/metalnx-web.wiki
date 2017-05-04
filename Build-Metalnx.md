@@ -34,7 +34,7 @@ Under the source folder run the following command for a quickstart:
 
     $ mvn clean generate-sources package -Ppreprod -Dmaven.test.skip=true 
 
-## Understanding the *mvn* command:
+## Understanding the `mvn` command:
 
 Maven is based around the central concept of a [build lifecycle](https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html). The *clean* phase cleans the project's working directory, *generate-sources* generates source code for inclusion in compilation, *package* takes the compiled code and package it in its distribution format, in this case the format is `war`.
 
@@ -42,13 +42,13 @@ You do not have to worry about downloading any dependencies. Maven will take car
 
 After downloading all dependencies, Maven will build all Metalnx subprojects in the following order: *emc-metalnx-core*, *emc-metalnx-services*, *emc-metalnx-shared*, *emc-metalnx-ui-admin* and *emc-metalnx-web*.
 
-## Finding the WAR file
+## Finding the `war` file
 
-When build is completed, you will get a **BUILD SUCCESS** message. Now, the Metalnx WAR file exists and it is ready to be deployed. The `war` file is named `emc-metalnx-web.war` and it can be found under `metalnx-web/emc-metalnx-web/target`.
+When build is completed, you will get a **BUILD SUCCESS** message. Now, the Metalnx `war` file exists and it is ready to be deployed. The `war` file is named `emc-metalnx-web.war` and it can be found under `metalnx-web/emc-metalnx-web/target`.
 
-## Deploying the Metalnx WAR file
+## Deploying the Metalnx `war` file
 
-With the `emc-metalnx-web.war` file in hands, it is easy to deploy it in on an Apache Tomcat server. There are few different ways to deploy WAR files in a Tomcat instance. In this tutorial, we will deploy Metalnx through the Tomcat Manager App (available at `http://{your-tomcat-host}:{your-tomcat-port}/manager/html`).
+With the `emc-metalnx-web.war` file in hands, it is easy to deploy it in on an Apache Tomcat server. There are few different ways to deploy `war` files in a Tomcat instance. In this tutorial, we will deploy Metalnx through the Tomcat Manager App (available at `http://{your-tomcat-host}:{your-tomcat-port}/manager/html`).
 
 ![Tomcat Manager app]
 
