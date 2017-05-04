@@ -83,11 +83,11 @@ Create the database called `metalnx` for the Metalnx application to use.
 
     mysql> CREATE DATABASE metalnx;
 
-Grant the user `metalnx` accress rights on the Metalnx database:
+Grant the user `metalnx` accress rights on the `metalnx` database:
 
     mysql> GRANT ALL PRIVILEGES ON * . * TO ‘metalnx’@’<HOSTNAME>’;
 
-Now reload the privileges so they take effect:
+Now, reload the privileges so they take effect:
 
     mysql> FLUSH PRIVILIGES:
 
