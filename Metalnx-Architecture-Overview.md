@@ -14,13 +14,14 @@ In Metalnx, there are some key components in the architecure, they are:
 
 ## HTTP Requests Examples
 
+### List Resources
 ![List Resources HTTP request](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/metalnx_list_resources_call.png)
 
-![Delete HTTP request](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/metalnx_del_user_call.png)
+### Delete User
+![Delete User HTTP request](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/metalnx_del_user_call.png)
 
+### List Templates
 ![List Templates HTTP request](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/metalnx_list_templates_call.png)
-
-
 
 ## Source code
 
