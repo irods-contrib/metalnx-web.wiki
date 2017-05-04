@@ -18,7 +18,7 @@ There are two packages used by the Metalnx setup script: `pyscopg2` for PostgreS
 	# apt-get install python-psycopg2    # PostgreSQL
 	# apt-get install python-mysqldb     # MySQL
 
-# Build 
+# Manual Build 
 This section describes the dependencies necessary to **build** the Metalnx Web project. If you are only installing Metalnx via `rpm` or `deb` packages, you can skip this section.
 
 Metalnx dependes on Maven 3.1 or higher. Before starting, you should have already installed Maven in your environment. Maven is a Apache project available at [https://maven.apache.org/download.cgi](https://maven.apacke.org/download.cgi). This website provides download links and you can also find a Maven overview and how to integrate the tool in your system.  
