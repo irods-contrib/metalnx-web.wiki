@@ -19,7 +19,7 @@ There are two packages used by the Metalnx setup script: `pyscopg2` for PostgreS
 	# apt-get install python-mysqldb     # MySQL
 
 # Manual Build 
-This section describes the dependencies necessary to **build** the Metalnx Web project. If you are only installing Metalnx via `rpm` or `deb` packages, you can skip this section.
+This section describes the dependencies *only necessary* to *build* the Metalnx Web project. **If you are only installing Metalnx via `rpm` or `deb` packages, you can skip this section**.
 
 If you want to build the Metalnx Web project manually, first ensure that you installed all dependencies listed in the section above before you proceed.
 
