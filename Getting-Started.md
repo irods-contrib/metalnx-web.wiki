@@ -15,9 +15,6 @@ If you want to know what is new in each relase, check out all releases of this p
 # Installing Metalnx
 
 ## Configure the Metalnx Database 
-
-*The Metalnx Database must be setup prior to starting Metalnx (the Setup Metalnx step).*
-
 The command to setup the database will vary between whether you will use MySQL or PostgreSQL as the Metalnx database. The steps are logically similar.
 
 ### PostgreSQL
