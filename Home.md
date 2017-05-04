@@ -27,7 +27,7 @@ If you have any problems with Metalnx, check out [Troubleshooting](https://githu
 
 ### License
 
-Copyright © 2015-17 EMC Corporation.
+Copyright © 2015-17 Dell EMC.
 
 This software is provided under the Software license provided in the [LICENSE](https://github.com/Metalnx/metalnx-web/blob/revision1/LICENSE.md) file.
 
