@@ -37,7 +37,7 @@ This second case exemplifies a request to the Metalnx with a parameter.
 
 ![Delete User HTTP request](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/metalnx_del_user_call.png)
 
-What is happening behving the scenes: 
+What is happening behind the scenes: 
 
 1. The client make a request to `/delete/bob` asking Metalnx to delete the user **bob**
 2. The Metalnx server gets the request. Request handling is done by the Controller layer - in this case, the `UserController`
