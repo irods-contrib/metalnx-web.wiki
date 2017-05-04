@@ -44,7 +44,7 @@ After downloading all dependencies, Maven will build all Metalnx subprojects in 
 
 ## Finding the WAR file
 
-When build is completed, you will get a "BUILD SUCCESS" message. Now, the Metalnx WAR file exists and it is ready to be deployed. The WAR file is named `emc-metalnx-web.war` and it can be found under `metalnx-web/emc-metalnx-web/target`.
+When build is completed, you will get a **BUILD SUCCESS** message. Now, the Metalnx WAR file exists and it is ready to be deployed. The WAR file is named `emc-metalnx-web.war` and it can be found under `metalnx-web/emc-metalnx-web/target`.
 
 ## Deploying the Metalnx WAR file
 
