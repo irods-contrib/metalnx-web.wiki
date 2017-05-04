@@ -10,7 +10,7 @@ Make sure your system has all dependencies necessary for the Metalnx Web applica
 In case you want older versions of the microservices, all binary packages are hosted on the [Metalnx page](https://bintray.com/metalnx) at Bintray. Click on the links to find older versions of [RPM](https://bintray.com/metalnx/rpm/emc-metalnx-web) and [DEB](https://bintray.com/metalnx/deb/emc-metalnx-web) packages.
 
 # Releases
-If you want to know what is new in each relase, check out all releases of this project [here](https://github.com/Metalnx/metalnx-web/releases).
+If you want to know what is new in each release, check out all releases of this project [here](https://github.com/Metalnx/metalnx-web/releases).
 
 # Install Metalnx
 
@@ -83,7 +83,7 @@ Create the database called `metalnx` for the Metalnx application to use.
 
     mysql> CREATE DATABASE metalnx;
 
-Grant the user `metalnx` accress rights on the `metalnx` database:
+Grant the user `metalnx` access rights on the `metalnx` database:
 
     mysql> GRANT ALL PRIVILEGES ON * . * TO ‘metalnx’@’<HOSTNAME>’;
 
@@ -97,7 +97,7 @@ Exit the `mysql` utility with the command:
 
 ## Setup iRODS Negotiation
 
-Before running the Metalnx setup script, make sure your iRODS negotiation paramaters are correct.
+Before running the Metalnx setup script, make sure your iRODS negotiation parameters are correct.
 
 By default, iRODS is configured as `CS_NEG_DONT_CARE` in the `core.re` file, which means that the server can use SSL or not to communicate with the client. `CS_NEG_REQUIRE` and `CS_NEG_REFUSE` can be also
 used. `CS_NEG_REQUIRE` means that iRODS will always use SSL communication while `CS_NEG_REFUSE` tells iRODS not to use SSL at all.
@@ -121,7 +121,7 @@ For more information about SSL configuration in Metalnx, check out the [PAM & SS
 
 If you **do not** want to use any SSL communication, before installing Metalnx we need to set the negotiation type on the grid to `CS_NEG_REFUSE`. 
 
-You can change the negotiation paramater in iRODS by either 1) changing the `core.re` file directly or 2) creating a new file and then adding this file to the *rule base set* section in the `server_config` file.
+You can change the negotiation parameter in iRODS by either 1) changing the `core.re` file directly or 2) creating a new file and then adding this file to the *rule base set* section in the `server_config` file.
 
 1) Changing `core.re`
 
@@ -183,7 +183,7 @@ The first step checks if the `java_devel` package exists in your system. If it d
 
      Executing config_tomcat_home (2/13)   
 
-It asks for the tomcat home directory. Provide the full pathname to the Tomcat home directory. The steps 3 to 6 are automatic, there is no input requried. You can follow what is happenning by reading the output messages.
+It asks for the tomcat home directory. Provide the full pathname to the Tomcat home directory. The steps 3 to 6 are automatic, there is no input required. You can follow what is happening by reading the output messages.
 
      Executing config_tomcat_shutdown (3/13)   # Shutdown the tomcat service
      Executing config_metalnx_package (4/13)   # Checks if any Metalnx package already exists in your environment
@@ -207,7 +207,7 @@ After the Metalnx database configuration, the script tests whether or not the cr
 
 *If you do not have `psycopg2` or `mysqldb` python modules installed in your system, the Metalnx setup script cannot test your database connection. In this case, warning messages will be displayed, but the setup will continue:*
 
-    No DB connection test modules detected. Skiping DB connection test.
+    No DB connection test modules detected. Skipping DB connection test.
     Notice that if your DB params are incorrect, Metalnx will not work as expected.
     To change these parameters, execute the configuration script again.
 
@@ -218,7 +218,7 @@ Now, you will be configuring the iRODS parameters to allow Metalnx connect to th
     Enter iRODS Zone [tempZone]:                                              # iRODS Zone Name. By default, it is tempZone
     Enter Authentication Schema (STANDARD, GSI, PAM, KERBEROS) [STANDARD]:    # iRODS authentication mechanism. By default, it is STANDARD
     Enter iRODS Admin User [rods]:                                            # iRODS Admin Username. By default, it is rods.
-    Enter iRODS Admin Password (it will not be displayed):                    # iRODS Admin Passoword. We do not provide any default value for that.
+    Enter iRODS Admin Password (it will not be displayed):                    # iRODS Admin Password. We do not provide any default value for that.
     
 The iRODS credentials are tested to make sure Metalnx is able to connect to the grid. If the connection is successful, the following message is shown:
 
@@ -255,7 +255,7 @@ The 11th step asks you to confirm if all params you set for both iRODS and the M
         * jobs.irods.username = rods
         * irods.host = icat.localdomain
     
-    Do you accept these configuration paramaters? (yes, no) [yes]:
+    Do you accept these configuration parameters? (yes, no) [yes]:
 
 By answering *no*, the execution of the script is aborted. By saying *yes*, the script creates the configuration files necessary for the Metalnx Web application to run:
 
@@ -273,7 +273,7 @@ The following steps are the two last steps for configuring Metalnx.
     [*] Executing config_displays_summary (13/13)
        - Metalnx configuration finished
 
-If everything is successfull, the script shows where to access Metalnx:
+If everything is successful, the script shows where to access Metalnx:
 
     Metalnx configuration finished successfully!
     You can access your Metalnx instance at:
