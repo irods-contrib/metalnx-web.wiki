@@ -21,6 +21,16 @@ In this example, the client requested the list of all resources available in the
 
 ![List Resources HTTP request](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/metalnx_list_resources_call.png)
 
+So, what happens is: 
+
+1. The client make a request to `/resources`
+2. The Metalnx servcer gets the request. Request handling is done by the Controller layer - in this case, the `ResourceController`
+3. `ResourceController` calls the service layer (more specifically, the `ResourceService`) to retrieve the list of all resources
+4. `ResourceService` asks Jargon to find all resources
+5. Jargon goes to iRODS asking for all resources it has
+6. When Jargon comes back with the existing resources, `ResourceService` creates a list of resources and return it to `ResourceController`
+7. With the list of resources in hand, `ResourceController` returns a `HTML` document containing this list.
+
 ### Delete User
 ![Delete User HTTP request](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/metalnx_del_user_call.png)
 
