@@ -151,7 +151,7 @@ new entry to the `rule_base_set` section. It should look like:
 
 **Just remember that once you modify this negotiation parameter to `CS_NEG_REFUSE` iRODS will never use SSL. If this is not the desired behaviour, check out the iRODS [documentation](https://docs.irods.org) to set up a grid with SSL.**
 
-### Package installation
+## Package installation
 As `root`, install the Metalnx application from either the `rpm` or `deb` packages.  These packages will have names similar to:
 
     emc-metalnx-webapp-X.X.X-X.noarch.rpm	# (CentOS / RHEL like systems)
