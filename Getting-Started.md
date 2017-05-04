@@ -109,7 +109,12 @@ You can change the negotiation paramater in iRODS by either 1) changing the `cor
 
 1) Changing `core.re`
 
-Open the `core.re` file under `/etc/irods/` and replace `acPreConnect(*OUT) { *OUT="CS_NEG_DONT_CARE"; }` with `acPreConnect(*OUT) { *OUT="CS_NEG_REFUSE"; }`.
+Open the `core.re` file under `/etc/irods/` and replace 
+
+    acPreConnect(*OUT) { *OUT="CS_NEG_DONT_CARE"; } 
+with 
+
+    acPreConnect(*OUT) { *OUT="CS_NEG_REFUSE"; }
 
 2) Creating a new rule file
 
