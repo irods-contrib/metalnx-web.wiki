@@ -36,7 +36,7 @@ On a Debian-like system install the Metalnx application, as root, using the comm
 
 ## Configure the Metalnx Database 
 
-*The Metalnx Database MUST be setup prior to starting Metalnx (the Setup Metalnx step).*
+*The Metalnx Database must be setup prior to starting Metalnx (the Setup Metalnx step).*
 
 The command to setup the database will vary between whether you will use MySQL or PostgreSQL as the Metalnx database. The steps are logically similar.
 
@@ -52,21 +52,21 @@ The command to setup the database will vary between whether you will use MySQL o
 # psql
 ```
 
-3) Create the database user metalnx for communication with the database.  (You can use a different database user name and password, but doing so will require manual edits to the Metalnx configuration files.) 
+3) Create the database user `metalnx` for communication with the database.  (You can use a different database user name and password, but doing so will require manual edits to the Metalnx configuration files.) 
 
     Postgres=# CREATE USER metalnx WITH PASSWORD 'metalnx';
 
 *You can use any database password that you can remember.  The username, `metalnx`, however is fixed*.
 
-4) Create the database metalnx for metalnx to use.   (The choice of database name `metalnx` is fixed.)
+4) Create the database called `metalnx` for the Metalnx application to use.
 
     Postgres=# CREATE DATABASE "metalnx";
 
-5) Grant the user metalnx accress rights on the Metalnx database
+5) Grant the user `metalnx` accress rights on the Metalnx database:
 
     Postgres=# GRANT ALL PRIVILEGES ON DATABASE "metalnx" TO metalnx;
 
-6) Exit the psql utility with the command:
+6) Exit the `psql` utility with the command:
 
     Postgres=# \q
 
@@ -95,22 +95,20 @@ Then, start and enable Postgres:
 ```
 ### Configure using MySQL
 
-1) Become the user mysql root user using the command:
+1) Become the mysql root user using the command:
 ```
 # mysql – u root -p
 ```
 
-*You will have to provide the MySQL root database password established when MySQL was first setup.*
-
-2) Create the database user metalnx for communication with the database.  (The choice of database name `metalnx` is fixed.) 
+2) Create the database user `metalnx` for communication with the database.
 
     mysql> CREATE USER ‘metalnx’@’<HOSTNAME>’ IDENTIFIED BY ‘metalnx’;
 
-3) Create the database metalnx for metalnx to use.   (You can choose to use a different username name, but doing so will require manual edits to the Metalnx configuration files.)
+3) Create the database called `metalnx` for the Metalnx application to use.
 
     mysql> CREATE DATABASE metalnx;
 
-4) Grant the user metalnx accress rights on the Metalnx database
+4) Grant the user `metalnx` accress rights on the Metalnx database:
 
     mysql> GRANT ALL PRIVILEGES ON * . * TO ‘metalnx’@’<HOSTNAME>’;
 
@@ -118,7 +116,7 @@ Then, start and enable Postgres:
 
     mysql> FLUSH PRIVILIGES:
 
-6) Exit the mysql utility with the command:
+6) Exit the `mysql` utility with the command:
 
     mysql> quit;
 
