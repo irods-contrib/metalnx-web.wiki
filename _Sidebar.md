@@ -12,6 +12,7 @@
             - [Using SSL](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started#using-ssl)
             - [No SSL](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started#no-ssl)
         - [Package Installation](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started#package-installation)
+        - [Setup Metalnx](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started#setup-metalnx)
 - [Development Workflow](https://github.com/Metalnx/metalnx-web/wiki/Development-Workflow)
 - [Metalnx Architecture Overview](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture-Overview)
     - [emc-metalnx-core](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture-Overview#emc-metalnx-core)
