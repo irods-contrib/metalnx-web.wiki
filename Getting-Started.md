@@ -290,7 +290,7 @@ This message means that the installation script could not restart Tomcat on its 
 
      # systemctl start tomcat
 
-**By now, Metalnx should be fully operational.**
+**By now, Metalnx should be up and running.**
 
 # Other Tools
 
