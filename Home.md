@@ -19,8 +19,7 @@ For **rodsuser** users:
 - **Collection Management:** Add, edit, upload, download, copy, move, and delete objects / collections as needed.
 - **Metadata Extraction:** Automatically extracts and  embedded metadata for .jpeg, .bam, .cram, & .vcf files into the ICAT.
 - **Metadata Management:** Add, edit, & remove metadata tags in via the collection management page.
-- **Metadata Templates:** Define templates with multiple metadata tags and default values.  Apply the template across one or many files from the Collection Management page. 
-- **Sample Sheet Extraction:** Metalnx can extract metadata from an Illumina sample sheet if organized properly and included as one of the files in a bulk ingest of files.
+- **Metadata Templates:** Define templates with multiple metadata tags and default values.  Apply the template across one or many files from the Collection Management page.
 
 Other Tools:
 
