@@ -37,7 +37,7 @@ Create the database called `metalnx` for the Metalnx application to use.
 
     Postgres=# CREATE DATABASE "metalnx";
 
-Grant the user `metalnx` accress rights on the `metalnx` database:
+Grant the user `metalnx` access rights on the `metalnx` database:
 
     Postgres=# GRANT ALL PRIVILEGES ON DATABASE "metalnx" TO metalnx;
 
