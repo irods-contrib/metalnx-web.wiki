@@ -157,13 +157,13 @@ As `root`, install the Metalnx application from either the `rpm` or `deb` packag
     emc-metalnx-webapp-X.X.X-X.noarch.rpm	# (CentOS / RHEL like systems)
     emc-metalnx-webapp-X.X.X-X.noarch.deb	# (Debian like systems)
 
-On CentOS install the Metalnx application package, as `root`, using the command:
+On CentOS, install the Metalnx application package using the command:
 
 ```
 # rpm –ivh emc-metalnx-webapp-1.X.X-X.noarch.rpm
 ```
 
-On a Debian-like system install the Metalnx application, as `root`, using the command:
+On a Debian-like systems, install the Metalnx application using the command:
 ```
 # dpkg –i emc-metalnx-webapp-1.X.X-X.noarch.deb
 ```
