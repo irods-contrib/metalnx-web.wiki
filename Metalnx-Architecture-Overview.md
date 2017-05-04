@@ -57,8 +57,8 @@ The idea in this example is to show how requests that do not go to iRODS are han
 2. The Metalnx server gets the request. Request handling is done by the Controller layer - in this case, `TemplateController`
 3. `TemplateController` calls the service layer (more specifically, `TemplateService`) to get the list of all existing templates
 4. `TemplateService` asks the `DAO` layer to find all *public* and *private* templates (more specifically, `TemplateDao`)
-5. TemplateDao queries the Metalnx database to retrieve the list of *public* templates
-5. TemplateDao queries the Metalnx database to retrieve the list of *private* templates that the user owns
+5. `TemplateDao` queries the Metalnx database to retrieve the list of *public* templates
+5. `TemplateDao` queries the Metalnx database to retrieve the list of *private* templates that the user owns
 6. `TemplateService` gets all *public* and *private* templates and return them to `TemplateController`
 7. `TemplateController` then creates an HTML document containing a list of templates that the user can see
 8. The client (browser) gets this `HTML` document as the response for the `/templates/` call and displays it to the user
