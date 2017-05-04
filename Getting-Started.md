@@ -19,12 +19,12 @@ The command to setup the database will vary between whether you will use MySQL o
 
 ### PostgreSQL
 
-1) Become the user postgres using the command:
+Become the user `postgres` using the command:
 ```
 # su – postgres
 ```
 
-2) Start the utility psql using the command:
+2) Start the utility `psql` using the command:
 ```
 # psql
 ```
