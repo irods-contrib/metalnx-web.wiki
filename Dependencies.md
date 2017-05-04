@@ -16,3 +16,10 @@ There are two packages used by the Metalnx setup script: `pyscopg2` for PostgreS
 	# apt-get install python-psycopg2    # PostgreSQL
 	# apt-get install python-mysqldb     # MySQL
 
+## Docker Dependencies
+
+* [Docker 1.9.1](https://www.docker.com/)
+* Metalnx source code (specifically the `packaging/docker` folder), (*This is needed if you are building the container locally*)
+* Metalnx `war` file already built (refer to **Metalnx Build Guide**), (*This is needed if you are building the container locally*)
+* Access to the Internet. The container building process needs to get files from the CentOS central repository in order to get the base system running.
+
