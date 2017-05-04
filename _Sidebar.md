@@ -58,4 +58,5 @@
       - [emc-metalnx-web](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture-Overview#emc-metalnx-web)
          - [Test](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture-Overview#test-package)
 - [Build Metalnx](https://github.com/Metalnx/metalnx-web/wiki/Build-Metalnx)
+- [Package Metalnx](https://github.com/Metalnx/metalnx-web/wiki/Package-Metalnx)
 - [LDAP](https://github.com/Metalnx/metalnx-web/wiki/LDAP)
