@@ -1,4 +1,4 @@
-## Web Application
+# Web Application
 
 The Metalnx Web application depends on:
 
@@ -18,7 +18,26 @@ There are two packages used by the Metalnx setup script: `pyscopg2` for PostgreS
 	# apt-get install python-psycopg2    # PostgreSQL
 	# apt-get install python-mysqldb     # MySQL
 
-## Docker Container
+# Build 
+This section describes the dependencies necessary to **build** the Metalnx Web project. If you are only installing Metalnx via `rpm` or `deb` packages, you can skip this section.
+
+Metalnx dependes on Maven 3.1 or higher. Before starting, you should have already installed Maven in your environment. Maven is a Apache project available at [https://maven.apache.org/download.cgi](https://maven.apacke.org/download.cgi). This website provides download links and you can also find a Maven overview and how to integrate the tool in your system.  
+
+You can typically install Maven via a package manager like `yum` or `apt-get`.  For example:
+
+    yum install maven
+ 
+If you desire to build the `rpm` or `deb` package versions of Metalnx you will need the approriate build tools.   For `rpm` packages that tool is `rpm-build`.
+
+```
+# yum install rpmdevtools rpm rpm-devel rpm-build
+```
+
+For `deb` packages, the tool is `dpkg-dev`:
+
+    apt-get install dpkg-dev
+
+# Docker Container
 
 * [Docker 1.9.1](https://www.docker.com/)
 * Metalnx source code (specifically the `packaging/docker` folder), (*This is needed if you are building the container locally*)
