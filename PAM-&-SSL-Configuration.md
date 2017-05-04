@@ -111,7 +111,7 @@ This *bob* user still needs to be added to the iRODS database (no need to set a 
 
     $ iadmin mkuser bob rodsuser
 
-*The following instructions are only necessary **if you want to use a command line to interact with iRODS**. Metalnx does not require any of the following changes*.
+The following instructions are only necessary **if you want to use a command line to interact with iRODS**. Metalnx does not require any of the following changes**.
 
 Modify the `irods_environment.json` file on the client to use PAM as the authentication scheme:
 
