@@ -29,7 +29,7 @@ Start the utility `psql` using the command:
 # psql
 ```
 
-Create the database user `metalnx` for communication with the database.  (You can use a different database user name and password, but doing so will require manual edits to the Metalnx configuration files.) 
+Create the database user `metalnx` for communication with the database.
 
     Postgres=# CREATE USER metalnx WITH PASSWORD 'metalnx';
 
