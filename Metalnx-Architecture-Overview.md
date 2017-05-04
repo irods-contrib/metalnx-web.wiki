@@ -24,7 +24,7 @@ In this example, the client requested the list of all resources available in the
 So, what happens is: 
 
 1. The client make a request to `/resources` asking for all resources
-2. The Metalnx servcer gets the request. Request handling is done by the Controller layer - in this case, the `ResourceController`
+2. The Metalnx server gets the request. Request handling is done by the Controller layer - in this case, the `ResourceController`
 3. `ResourceController` calls the service layer (more specifically, the `ResourceService`) to retrieve the list of all resources
 4. `ResourceService` asks Jargon to find all resources
 5. Jargon goes to iRODS asking for all resources it has
