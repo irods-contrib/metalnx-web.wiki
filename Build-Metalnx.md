@@ -39,7 +39,9 @@ Under the source folder run the following command for a quickstart:
 
 Maven is based around the central concept of a [build lifecycle](https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html). The *clean* phase cleans the project's working directory, *generate-sources* generates source code for inclusion in compilation, *package* takes the compiled code and package it in its distribution format, in this case the format is `.war`.
 
-You do not have to worry about downloading any dependencies. Maven will take care of that for you. Any other package that Metalnx requires will be downloaded from the [Maven repository](http://mvnrepository.com/). After downloading all dependencies, Maven will build all Metalnx subprojects in the following order: *emc-metalnx-core*, *emc-metalnx-services*, *emc-metalnx-shared*, *emc-metalnx-ui-admin*, *emc-metalnx-ui-user* and *emc-metalnx-web*.
+You do not have to worry about downloading any dependencies. Maven will take care of that for you. Any other package that Metalnx requires will be downloaded from the [Maven repository](http://mvnrepository.com/). 
+
+After downloading all dependencies, Maven will build all Metalnx subprojects in the following order: *emc-metalnx-core*, *emc-metalnx-services*, *emc-metalnx-shared*, *emc-metalnx-ui-admin*, *emc-metalnx-ui-user* and *emc-metalnx-web*.
 
 ### Finding the WAR file
 
