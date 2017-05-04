@@ -37,9 +37,10 @@ If you want to build the Metalnx Web project manually, first ensure that you ins
 Metalnx depends on Maven 3.1 or higher. Before starting, you should have already installed Maven in your environment. Maven is a Apache project available at [https://maven.apache.org/download.cgi](https://maven.apacke.org/download.cgi). This website provides download links and you can also find a Maven overview and how to integrate the tool in your system.  
 
 You can typically install Maven via a package manager like `yum` or `apt-get`.  For example:
+```
+# yum install maven
+```
 
-    yum install maven
- 
 If you desire to build the `rpm` or `deb` package versions of Metalnx you will need the approriate build tools.   For `rpm` packages that tool is `rpm-build`.
 
 ```
@@ -47,8 +48,9 @@ If you desire to build the `rpm` or `deb` package versions of Metalnx you will n
 ```
 
 For `deb` packages, the tool is `dpkg-dev`:
-
-    apt-get install dpkg-dev
+```
+# apt-get install dpkg-dev
+```
 
 # Docker Container
 
