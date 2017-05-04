@@ -1,4 +1,5 @@
 - [Home](https://github.com/Metalnx/metalnx-web/wiki)
+- [Dependencies](https://github.com/Metalnx/metalnx-web/wiki/Dependencies)
 - [Getting Started](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started)
     - [Before Installation](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started#before-installation)
     - [Download Binary Packages](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started#download-binary-packages)
@@ -8,7 +9,6 @@
             - [PostgreSQL](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started#postgresql)
             - [MySQL](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started#mysql)
         - [Setup iRODS Negotiation](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started#setup-irods-negotiation)
-- [Dependencies](https://github.com/Metalnx/metalnx-web/wiki/Dependencies)
 - [Development Workflow](https://github.com/Metalnx/metalnx-web/wiki/Development-Workflow)
 - [Metalnx Architecture Overview](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture-Overview)
     - [emc-metalnx-core](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture-Overview#emc-metalnx-core)
