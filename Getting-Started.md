@@ -167,3 +167,131 @@ On a Debian-like systems, install the Metalnx application using the command:
 ```
 # dpkg –i emc-metalnx-webapp-1.X.X-X.noarch.deb
 ```
+
+## Setup Metalnx 
+The Metalnx installation package comes with a setup script. The script will help to setup the Metalnx in according to your environment.
+
+Once the `rpm` or `deb` package is installed, run the Metalnx setup script, as `root`:
+
+    # python /opt/emc/setup_metalnx.py
+
+*In case `setup_metalnx.py` cannot find the `pyscopg2` or `MySQL` modules, please run the following commands to install the required dependencies according to your database (MySQL or Postgres) and your OS distribuition*:
+
+	# apt-get install python-psycopg2    # Ubuntu - PostgreSQL
+	# apt-get install python-mysqldb     # Ubuntu - MySQL
+	# yum install python-psycopg2	     # CentOS - PostgreSQL
+	# yum install MySQL-python           # CentOS - MySQL
+
+The script is organized in steps, so you can easily identify what is changed during its execution. The script will request several pieces of information and it will make sure all dependencies required by Metalnx are met. Details below:
+
+     Executing config_java_devel (1/13)   
+
+The first step checks if the `java_devel` package exists in your system. If it does, the script goes to step two:
+
+      Executing config_tomcat_home (2/13)   
+
+It asks for the tomcat home directory. Provide the full pathname to the Tomcat home directory. The steps 3 to 6 are automatic, there is no input requried. You can follow what is happenning by reading the output messages.
+
+      Executing config_tomcat_shutdown (3/13)   # Shutdown the tomcat service
+      Executing config_metalnx_package (4/13)   # Checks if any Metalnx package already exists in your environment
+      Executing config_existing_setup (5/13)    # Saves current installed Metalnx configuration, if any
+      Executing config_war_file (6/13)          # Installs the Metalnx WAR file into Tomcat
+
+The step 7 asks the Metalnx Database configuration parameters, as follows:
+
+     Executing config_database (7/13)                                      # Configures database access
+     Enter the Metalnx Database type (mysql, postgresql) [mysql]: mysql    # Metalnx database type. By default, it is MySQL
+     Enter Metalnx Database Host [localhost]:                              # Database hostname. By default, it is localhost.
+     Enter Metalnx Database Port [3306]:                                   # Database port. The default port is 3306 for MySQL and 5432 for PostgreSQL
+     Enter Metalnx Database Name [metalnx]:                                # Database name. By default, it is "metalnx".
+     Enter Metalnx Database User [metalnx]:                                # Database user. By default, it is "metalnx"
+     Enter Metalnx Database Password (it will not be displayed):           # Database password. We do not provide any default value for that.     
+            
+After the Metalnx database configuration, the script tests whether or not the credentials are valid by connecting to the database. If it is successful, the following message is shown:
+
+    * Testing database connection...
+    * Database connection successful.
+
+Now, you will be configuring the iRODS parameters to allow Metalnx connect to the grid.
+
+    Enter iRODS Host [localhost]:                                             # iRODS machine's hostname. By default, it is localhost
+    Enter iRODS Port [1247]:                                                  # port number used to communicate with the iCAT. By default, it is 1247
+    Enter iRODS Zone [tempZone]:                                              # iRODS Zone Name. By default, it is tempZone
+    Enter Authentication Schema (STANDARD, GSI, PAM, KERBEROS) [STANDARD]:    # iRODS authentication mechanism. By default, it is STANDARD
+    Enter iRODS Admin User [rods]:                                            # iRODS Admin Username. By default, it is rods.
+    Enter iRODS Admin Password (it will not be displayed):                    # iRODS Admin Passoword. We do not provide any default value for that.
+    
+The iRODS credentials are tested to make sure Metalnx is able to connect to the grid. If the connection is successful, the following message is shown:
+
+    * Testing iRODS connection...
+    * iRODS connection successful.
+
+After the iRODS configuration step, the script checks if it is necessary to restore any previous configuration files.
+
+    Executing config_restore_conf (9/13)
+ 
+The next step is related to HTTPS configuration. 
+ 
+    Executing config_set_https (10/13)
+ 
+The 11th step asks you to confirm if all params you set for both iRODS and the Metalnx database are correct.
+
+    Executing config_confirm_props (11/13)
+        - Confirm configuration parameters
+
+    Metalnx Database Parameters:
+        * db.type = mysql
+        * db.db_name = metalnx
+        * db.port = 3306
+        * db.host = localhost
+        * db.username = metalnx
+
+    iRODS Paramaters:
+        * irods.port = 1247
+        * irods.auth.scheme = STANDARD
+        * irods.zoneName = tempZone
+        * jobs.irods.username = rods
+        * irods.host = icat.localdomain
+    
+    Do you accept these configuration paramaters? (yes, no) [yes]:
+
+By answering *no*, the execution of the script is aborted. By saying *yes*, the script creates the configuration files necessary for the Metalnx Web application to run:
+
+    * Creating Database properties file...
+    * Database properties file created.
+    * Creating iRODS properties file...
+    * iRODS properties file created.
+
+The following steps are the two last steps for configuring Metalnx.
+
+    [*] Executing config_tomcat_startup (12/13)
+       - Starting tomcat back again
+    Redirecting to /bin/systemctl start  tomcat.service
+
+    [*] Executing config_displays_summary (13/13)
+       - Metalnx configuration finished
+
+If everything is successfull, the script shows where to access Metalnx:
+
+    Metalnx configuration finished successfully!
+    You can access your Metalnx instance at:
+        http://<hostname>:8080/emc-metalnx-web/login/
+    
+    For further information and help, refer to:
+        https://github.com/Metalnx/metalnx-web
+
+Follow these actions the following question will be asked.
+
+    Do you want to enable HTTPS on Tomcat and Metalnx? [Y/n]:  
+
+If you respond “n” Tomcat and Metalnx will be setup to respond to http protocol on port 8080. If you press “Y” or ‘y’ it will configure Tomcat to use SSL encryption (https) for its connections on port 8443.
+
+**Note:** If you answer “Y” (the default) Tomcat and Metalnx will be setup to respond only using the https protocol on port 8443.  
+
+If you encounter a message in the script that reads:
+
+    Starting Tomcat ... Failed. Tomcat could not be started. Please do it manually.
+
+This message means that the installation script could not restart Tomcat on its own.  You will need to take this action manually using the systemctl command (see below).   This is a known issue.
+
+     # systemctl start tomcat
