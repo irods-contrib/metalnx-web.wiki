@@ -40,7 +40,7 @@ On a Debian-like system install the Metalnx application, as root, using the comm
 
 The command to setup the database will vary between whether you will use MySQL or PostgreSQL as the Metalnx database. The steps are logically similar.
 
-### Configure PostgreSQL
+### PostgreSQL
 
 1) Become the user postgres using the command:
 ```
@@ -93,7 +93,7 @@ Then, start and enable Postgres:
 # systemctl start postgresql
 # systemctl enable postgresql
 ```
-### Configure using MySQL
+### MySQL
 
 1) Become the mysql root user using the command:
 ```
