@@ -33,7 +33,7 @@ So, what happens is:
 8. The client (browser) gets this `HTML` document as the response for the `/resources` call and displays it to the user
 
 ### Delete User
-This second case examplifies a request to the Metalnx with a parameter.
+This second case exemplifies a request to the Metalnx with a parameter.
 
 ![Delete User HTTP request](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/metalnx_del_user_call.png)
 
