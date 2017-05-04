@@ -1,4 +1,4 @@
-This post guides you through dependencies for the Metalnx Web application.
+This post lists all dependencies for the Metalnx Web application.
 
 # Web Application
 
