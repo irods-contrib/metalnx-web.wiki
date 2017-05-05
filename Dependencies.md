@@ -8,6 +8,9 @@ Java 1.8 or higher
 ### iRODS
 iRODS 4.1.8+ or 4.2.0+
 
+### Python
+Python 2.7
+
 ### Database
 
 #### MySQL
