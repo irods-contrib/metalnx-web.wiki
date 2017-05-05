@@ -102,11 +102,18 @@ Same layout code for different devices: desktop, tablets, and smartphones. As we
 ![Boostrap Responsive](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/boostrap-responsive.png)
 
 ### Response Types 
-There are two types of reponse Metalnx creates: rendered HTML page or JSON. The first type is more common, it follows the MVC flow. The controller layer returns an HTML page from the view layer with all Thymeleaf tags translated.
+There are two types of reponse Metalnx creates: rendered HTML page or JSON. 
+
+#### HTML
+
+Returning HTML pages is more common, it follows the MVC flow. The controller layer returns an HTML page from the view layer with all Thymeleaf tags translated.
 
 ![HTML Response Type](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/response-types.png)
 
-The other type of response that Metalnx can write is a JSON. JSON is basically used by Datatables plugin to draw its contents. The datatables plugin has a feature in which we can use a custom request to retrieve data, in other words, server-side processing. Datatables delegates data processing (sorting, ordering, page size, calculates pagination, etc) to the server instead of doing it by itself.
+#### JSON
+The other type of response existing in Metalnx is JSON. It is basically used by the datatables plugin to draw its content.
+
+Datatables has a feature in which we can use a custom request to retrieve data, in other words, server-side processing. It delegates data processing (sorting, ordering, page size, pagination, etc) to the server instead of doing it on the browser.
 
 ![](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/response-types-datatables.png)
 
