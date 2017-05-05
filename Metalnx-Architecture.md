@@ -102,7 +102,7 @@ Same layout code for different devices: desktop, tablets, and smartphones. As we
 ![Boostrap Responsive](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/boostrap-responsive.png)
 
 ### Response Types 
-There are two types of reponse Metalnx creates: rendered HTML page or JSON. 
+There are two types of reponse Metalnx creates: HTML or JSON. 
 
 #### HTML
 
