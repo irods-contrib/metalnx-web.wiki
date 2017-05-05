@@ -67,7 +67,7 @@
 - [Build Metalnx](https://github.com/Metalnx/metalnx-web/wiki/Build-Metalnx)
     - [Metalnx Repository](https://github.com/Metalnx/metalnx-web/wiki/Build-Metalnx#metalnx-repository)
     - [Metalnx Compilation Pipeline](https://github.com/Metalnx/metalnx-web/wiki/Build-Metalnx#metalnx-compilation-pipeline)
-    - [U nderstanding The mvn Command](https://github.com/Metalnx/metalnx-web/wiki/Build-Metalnx#understanding-the-mvn-command)
+    - [Understanding The mvn Command](https://github.com/Metalnx/metalnx-web/wiki/Build-Metalnx#understanding-the-mvn-command)
     - [Finding the war file](https://github.com/Metalnx/metalnx-web/wiki/Build-Metalnx#finding-the-war-file)
     - [Deploying the war file](https://github.com/Metalnx/metalnx-web/wiki/Build-Metalnx#deploying-the-metalnx-war-file)
 - [Package Metalnx](https://github.com/Metalnx/metalnx-web/wiki/Package-Metalnx)
