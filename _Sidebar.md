@@ -71,4 +71,8 @@
     - [Finding the war file](https://github.com/Metalnx/metalnx-web/wiki/Build-Metalnx#finding-the-war-file)
     - [Deploying the war file](https://github.com/Metalnx/metalnx-web/wiki/Build-Metalnx#deploying-the-metalnx-war-file)
 - [Package Metalnx](https://github.com/Metalnx/metalnx-web/wiki/Package-Metalnx)
+    - [Compilation](https://github.com/Metalnx/metalnx-web/wiki/Package-Metalnx#compilation)
+    - [Create rpm and deb Packages](https://github.com/Metalnx/metalnx-web/wiki/Package-Metalnx#create-rpm-and-deb-packages)
+        - [rpm](https://github.com/Metalnx/metalnx-web/wiki/Package-Metalnx#rpm)
+        - [deb](https://github.com/Metalnx/metalnx-web/wiki/Package-Metalnx#deb)
 - [LDAP](https://github.com/Metalnx/metalnx-web/wiki/LDAP)
