@@ -38,7 +38,7 @@
        - [emc-metalnx-core](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture#emc-metalnx-core)
             - [DAO](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture#dao)
             - [Entities](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture#entities)
-            - [Metalnx Architecture Overview](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture#exceptions)
+            - [Exceptions](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture#exceptions)
             - [Utils](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture#utils)
             - [Resources](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture#resources)
        - [emc-metalnx-services](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture#emc-metalnx-services)
