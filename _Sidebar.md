@@ -34,6 +34,7 @@
         - [List Resources](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture#list-resources)
         - [Delete User](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture#delete-user)
         - [List Templates](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture#list-templates)
+    - [Frontend frameworks and tools](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture#frontend-frameworks-and-tools)
     - [Source Code](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture#source-code)
        - [emc-metalnx-core](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture#emc-metalnx-core)
             - [DAO](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture#dao)
