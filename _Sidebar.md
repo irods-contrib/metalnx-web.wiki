@@ -3,6 +3,7 @@
     - [Web Application](https://github.com/Metalnx/metalnx-web/wiki/Dependencies#web-application)
         - [Java](https://github.com/Metalnx/metalnx-web/wiki/Dependencies#java)
         - [iRODS](https://github.com/Metalnx/metalnx-web/wiki/Dependencies#irods)
+        - [Python](https://github.com/Metalnx/metalnx-web/wiki/Dependencies#python)
         - [Database](https://github.com/Metalnx/metalnx-web/wiki/Dependencies#database)
            - [MySQL](https://github.com/Metalnx/metalnx-web/wiki/Dependencies#mysql)
            - [PostgreSQL](https://github.com/Metalnx/metalnx-web/wiki/Dependencies#postgresql)
