@@ -70,7 +70,9 @@ The idea in this example is to show how requests that do not go to iRODS are han
 Metalnx uses Thymeleaf, Datatables and Bootstrap as frontend technologies in addition to HTML, CSS and JavaScript.
 
 ### Thymeleaf
-Thymeleaf is a modern server-side Java template engine for both web and standalone environments. It is a view technology that fits perfectly the Spring MVC framework. It allows developers to introduce tag attributes that only Thymeleaf can interpret and it won't get in the way of the HTML code in case the developer needs to display the page without rendering the Thymeleaf attributes.
+Thymeleaf is a modern server-side Java template engine for both web and standalone environments. It is a view technology that fits perfectly the Spring MVC framework. 
+
+It allows developers to introduce tag attributes that only Thymeleaf can interpret and it won't get in the way of the HTML code in case the developer needs to display the page without rendering the Thymeleaf attributes.
 
 Thymeleaf uses the standard dialects (HTML tags will contain attributes with prefix `th:` in them). It executes Spring Expression Language on the context variables to render them, which are called *model attributes* in Spring. Another great feature that Thymeleaf offers is internationalization. We can retrieve locale-specific messages from external sources (`.properties` file), referencing them by a key.
 
