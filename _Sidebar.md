@@ -30,7 +30,7 @@
 - [Development Workflow](https://github.com/Metalnx/metalnx-web/wiki/Development-Workflow)
 - [Metalnx Architecture](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture)
     - [Overview](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture#overview)
-    - [HTTP Requests Examples](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture-Overview#http-requests-examples)
+    - [HTTP Requests Examples](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture#http-requests-examples)
         - [List Resources](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture#list-resources)
         - [Delete User](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture#delete-user)
         - [List Templates](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture#list-templates)
