@@ -93,7 +93,9 @@ Datatables is a jQuery plugin that adds multiple functionalities to the simple H
 ![Datatables](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/datatables.png)
 
 ### Boostrap
-Bootstrap is used for developing responsive Web interface for desktop and mobile browsers. It comes with components to have an easy start when developing a web interface. Bootstrap has an extensive list of components commonly used in Web interfaces like: icons, buttons, styled forms, breadcrumb, alerts, styled lists, thumbnails, etc. 
+Bootstrap is used for developing responsive Web interface for desktop and mobile browsers. It comes with components to have an easy start when developing a web interface. 
+
+It has an extensive list of components commonly used in Web interfaces like: icons, buttons, styled forms, breadcrumb, alerts, styled lists, thumbnails, etc. 
 
 Same layout code for different devices: desktop, tablets, and smartphones. As we can see bellow:
 
