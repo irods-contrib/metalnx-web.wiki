@@ -74,7 +74,7 @@ Thymeleaf is a modern server-side Java template engine for both web and standalo
 
 Thymeleaf uses the standard dialects (HTML tags will contain attributes with prefix `th:` in them). It executes Spring Expression Language on the context variables to render them, which are called *model attributes* in Spring.
 
-Another great feature that Thymeleaf offers is internationalization. We can retrieve locale-specific messages from external sources (`.properties` file), referencing them by a key. Pages written with this technology don’t need to run the Spring Application to preview them. We can just open the HTML files in the browser, because they are basically HTML pages with something more. This is different, for example, from JSP/JSTL pages which needs the application to be up and running to be rendered.
+Another great feature that Thymeleaf offers is internationalization. We can retrieve locale-specific messages from external sources (`.properties` file), referencing them by a key. Pages written with this technology do not need to run the Spring Application to preview them. We can just open the HTML files in the browser, because they are basically HTML pages with something more. This is different, for example, from JSP/JSTL pages which needs the application to be up and running to be rendered.
 
 #### How does Metalnx use it?
 In the Spring MVC context, by default, the methods in the controller layer must return a String that corresponds to the path of an HTML page. Methods in controller put everything that needs to be displayed in a Model object, which in turn will be rendered in the HTML page.
