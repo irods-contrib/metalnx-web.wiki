@@ -65,6 +65,61 @@ The idea in this example is to show how requests that do not go to iRODS are han
 7. `TemplateController` then creates an HTML document containing a list of templates that the user can see
 8. The client (browser) gets this `HTML` document as the response for the `/templates/` call and displays it to the user
 
+## Frontend Frameworks and Tools
+
+Thymeleaf, Datatables and Bootstrap.
+
+### Thymeleaf
+
+- Thymeleaf is a modern server-side Java template engine for both web and standalone environments. 
+- It is a View technology that fits perfectly the Spring MVC framework.
+- It allows developers to introduce tag attributes that only Thymeleaf can interpret and it won't get in the way of the -
+ HTML code in case the developer needs to display the page without rendering the Thymeleaf attributes.
+- Thymeleaf uses the standard dialects (HTML tags will contain attributes with prefix th: in them).
+- Thymeleaf executes Spring Expression Language on the context variables to render them, which are called ‘model attributes’ in Spring
+- Another great feature that Thymeleaf offers is internationalization. We can retrieve locale-specific messages from external sources (.properties file), referencing them by a key.
+- Pages written with this technology don’t need to run the Spring Application to preview them. We can just open the HTML files in the browser, because they are basically HTML pages with something more. This is different, for example, from JSP/JSTL pages which needs the application to be up and running to be rendered.
+
+#### How does Metalnx use it?
+- In the Spring MVC context, by default, the methods in the controller layer must return a String that corresponds to the path of an HTML page
+- Methods in controller put everything that needs to be displayed in a Model object, which in turn will be rendered in the HTML page.
+
+![Controller](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/controller-thymeleaf.png)
+
+### Datatables
+
+- jQuery plugin that adds multiple functionalities to the simple HTML table.
+- Some of its features are:
+    - Pagination, instant search and multi-column ordering
+    - Supports almost any data source: DOM, Javascript, Ajax and server-side processing
+    - Easily theme-able: DataTables, jQuery UI, Bootstrap, Foundation
+    - Internationalisable
+
+![Datatables](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/datatables.png)
+
+### Boostrap
+
+- Bootstrap is used for developing responsive web interface for computer and mobile browsers
+- It comes with components to have an easy start when developing a web interface
+- Bootstrap has an extensive list of components commonly used in web interfaces like: icons, buttons, styled forms, breadcrumb, alerts, styled lists, thumbnails, etc.
+- Same layout code for different devices: desktop, tablets, and smartphones
+
+![Boostrap Responsive](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/boostrap-responsive.png)
+
+### Response Types 
+
+- There are two types of reponse Metalnx creates: rendered HTML page or JSON.
+- The first type is more common, it follows the MVC flow. The controller layer returns an HTML page from the view layer with all Thymeleaf tags translated.
+
+![HTML Response Type](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/response-types.png)
+
+- The other type of response that Metalnx can write is a JSON.
+- JSONs are basically used by Datatables plugin to draw its contents.
+- Datatables plugin has a feature in which we can use a custom request to retrieve data, in other words, server-side processing.
+- Datatables delegates data processing (sorting, ordering, page size, calculates pagination, etc) to the server instead of doing it by itself.
+
+![](https://github.com/Metalnx/metalnx-web/blob/master/docs/IMAGES/response-types-datatables.png)
+
 ## Source code
 
 ### emc-metalnx-core
