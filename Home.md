@@ -21,7 +21,7 @@ For **rodsuser** users:
 - **Metadata Management:** Add, edit, & remove metadata tags in via the collection management page.
 - **Metadata Templates:** Define templates with multiple metadata tags and default values.  Apply the template across one or many files from the Collection Management page.
 
-### Willing to install Metalnx?
+### Do you want to install Metalnx?
 Check out [Getting Started](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started).
 
 ### Having trouble installing Metalnx?
