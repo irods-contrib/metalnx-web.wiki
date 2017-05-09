@@ -44,6 +44,7 @@ Grant the user `metalnx` access rights on the `metalnx` database:
 Exit the `psql` utility with the command:
 
     Postgres=# \q
+    $ exit
 
 Some extra configuration may be needed for Metalnx to be able to authenticate correctly against Postgres.
 
