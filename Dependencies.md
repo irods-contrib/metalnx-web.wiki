@@ -11,6 +11,12 @@ iRODS 4.1.8+ or 4.2.0+
 ### Python
 Python 2.7
 
+### Web Server
+Tomcat 7 or higher
+
+    $ sudo yum -y install tomcat
+    $ sudo apt-get -y install tomcat7
+
 ### Database
 
 #### MySQL
@@ -37,12 +43,6 @@ Save `pg_hba.conf` and exit. After this configuration, Postgres is now configure
 
     $ sudo systemctl start postgresql
     $ sudo systemctl enable postgresql
-
-### Web Server
-Tomcat 7 or higher
-
-    $ sudo yum -y install tomcat
-    $ sudo apt-get -y install tomcat7
 
 There are two packages used by the Metalnx setup script: `pyscopg2` for PostgreSQL and `mysqldv` for MySQL. They are used to check whether or not the credentials entered are correct and Metalnx has access to the database. To install those packages, please run the following commands according to your OS distribuition:
 
