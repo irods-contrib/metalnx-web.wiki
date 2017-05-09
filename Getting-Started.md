@@ -46,29 +46,8 @@ Exit the `psql` utility with the command:
     Postgres=# \q
     $ exit
 
-Some extra configuration may be needed for Metalnx to be able to authenticate correctly against Postgres.
+Some extra configuration may be needed for Metalnx to be able to authenticate correctly against Postgres. Make sure you configured PostgreSQL as described in the [Database Dependency](https://github.com/Metalnx/metalnx-web/wiki/Dependencies#postgresql) section.
 
-Open the Postgres HBA configuration file:
-
-```
-# vim /var/lib/pgsql/data/pg_hba.conf
-```
-
-Find the lines that look like this, near the bottom of the file:
-
-	host    all             all             127.0.0.1/32            ident
-	host    all             all             ::1/128                 ident
-
-Replace *ident* with *md5* or *trust*:
-
-	host    all             all             127.0.0.1/32            md5
-	host    all             all             ::1/128                 md5
-
-Then, start and enable Postgres:
-```
-# systemctl start postgresql
-# systemctl enable postgresql
-```
 ### MySQL
 
 Become the mysql `root` user using the command:
