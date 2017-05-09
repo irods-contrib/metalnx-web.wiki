@@ -83,7 +83,7 @@ Restart the tomcat service using the commands:
 
 It should be enough for you to have access to Metalnx at `http://<hostname>:8080/emc-metalnx-web/login/`.
 
-# Migrating from Metalnx 1.0.X to Metalnx 1.1.0
+# Migrating from Metalnx 1.0.X to Metalnx 1.1.X
 
 If you already have an instance of Metalnx up and running on your environment and want to upgrade it to the latest version make sure you read this note. There are some configuration parameters that have been added and are required by the application to work properly with microservices.
 
