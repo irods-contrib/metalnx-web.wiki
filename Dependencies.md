@@ -17,7 +17,26 @@ Python 2.7
 MySQL 5.6 or higher
 
 #### PostgreSQL
-PostgreSQL 9.3 or higher
+PostgreSQL 9.2 or higher
+
+    $ sudo yum install postgresql-server postgresql-contrib
+    $ sudo postgresql-setup initdb
+    $ sudo vi /var/lib/pgsql/data/pg_hba.conf
+
+Find the following lines:
+
+    host    all             all             127.0.0.1/32            ident
+    host    all             all             ::1/128                 ident
+
+Replace `ident` with `md5` or `trust`:
+
+    host    all             all             127.0.0.1/32            md5
+    host    all             all             ::1/128                 md5
+
+Save `pg_hba.conf` and exit. After this configuration, Postgres is now configured to allow password authentication. Now start and enable PostgreSQL:
+
+    $ sudo systemctl start postgresql
+    $ sudo systemctl enable postgresql
 
 ### Web Server
 Tomcat 7 or higher
