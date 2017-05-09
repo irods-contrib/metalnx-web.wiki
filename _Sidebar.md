@@ -31,7 +31,7 @@
         - [firewall-cmd](https://github.com/Metalnx/metalnx-web/wiki/Troubleshooting#firewall-cmd-centos-7)
         - [iptables](https://github.com/Metalnx/metalnx-web/wiki/Troubleshooting#iptables)
         - [Configure Tomcat Roles](https://github.com/Metalnx/metalnx-web/wiki/Troubleshooting#configure-tomcat-roles)
-    - [Migrating from Metalnx 1.0.x to 1.1.0](https://github.com/Metalnx/metalnx-web/wiki/Troubleshooting#migrating-from-metalnx-10x-to-metalnx-110)
+    - [Migrating from Metalnx 1.0.x to 1.1.X](https://github.com/Metalnx/metalnx-web/wiki/Troubleshooting#migrating-from-metalnx-10x-to-metalnx-11x)
 - [Development Workflow](https://github.com/Metalnx/metalnx-web/wiki/Development-Workflow)
 - [Metalnx Architecture](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture)
     - [Overview](https://github.com/Metalnx/metalnx-web/wiki/Metalnx-Architecture#overview)
