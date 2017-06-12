@@ -1,7 +1,7 @@
 This document walks you through the creation of a Metalnx Docker Container. There are two ways of using the Metalnx docker container:
 
 * You can either run the already built container hosted on [DockerHub][dockerhub-metalnx] or
-* you can build MetaLnx container on your environment and run it locally
+* you can build Metalnx container on your environment and run it locally
 
 Before going any further, make sure your system meets the [dependencies](https://github.com/Metalnx/metalnx-web/wiki/Dependencies#docker-container) listed for Docker.
 
@@ -69,7 +69,7 @@ The `.` character at the end of the commands tells Docker where the **Dockerfile
 
 Keep in mind that the **-p** parameter maps a port from the host machine to the container. You can replace the host port with any port you want, but the container port must be *8080*, unless you customize the image (refer to the next section for instruction on how to do this).
 
-## Modifying MetaLnx container
+## Modifying Metalnx container
 The **Dockerfile** file is a script that describes the steps for how to build the container. You can adapt this file to your needs (change base operating system, modifying database manager, etc). If you need to execute any command on  container startup, please modify the `start_metalnx.sh` script under your `<Metalnx_source_root>/packaging/docker` directory.
 
 ## Troubleshooting
