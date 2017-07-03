@@ -24,6 +24,7 @@
         - [Package Installation](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started#package-installation)
         - [Setup Metalnx](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started#setup-metalnx)
         - [Other Tools](https://github.com/Metalnx/metalnx-web/wiki/Getting-Started#other-tools)
+- [FAQ](https://github.com/Metalnx/metalnx-web/wiki/FAQ)
 - [PAM & SSL Configuration](https://github.com/Metalnx/metalnx-web/wiki/PAM-&-SSL-Configuration)
 - [Docker](https://github.com/Metalnx/metalnx-web/wiki/Docker)
 - [Troubleshooting](https://github.com/Metalnx/metalnx-web/wiki/Troubleshooting)
