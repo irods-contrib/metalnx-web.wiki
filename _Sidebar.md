@@ -84,4 +84,4 @@
         - [rpm](https://github.com/Metalnx/metalnx-web/wiki/Package-Metalnx#rpm)
         - [deb](https://github.com/Metalnx/metalnx-web/wiki/Package-Metalnx#deb)
 - [LDAP](https://github.com/Metalnx/metalnx-web/wiki/LDAP)
-- [History] (https://github.com/Metalnx/metalnx-web/wiki/Metalnx---A-Brief-History)
+- [History](https://github.com/Metalnx/metalnx-web/wiki/Metalnx---A-Brief-History)
