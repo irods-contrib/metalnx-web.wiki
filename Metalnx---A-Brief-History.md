@@ -1,11 +1,11 @@
-[Metalnx Logo](https://github.com/Metalnx/metalnx-web/blob/revision1/docs/IMAGES/mlx_logo_blue.png)
+![Metalnx Logo](https://github.com/Metalnx/metalnx-web/blob/revision1/docs/IMAGES/mlx_logo_blue.png)
 
-#Metalnx: A Brief History
+# Metalnx: A Brief History
 
 10/2017
 Steve Worth
 
-#####The Start
+##### The Start
 
 In late 2014 I was approached by another EMC colleague, Sue Smith, to help investigate how metadata was evolving and could be applied to Big Data management beyond  tagging and searching engine use.
 
@@ -17,7 +17,7 @@ We met the iRODS developers (a fantastic group of software developers), learned 
 
 Along the way we were introduced to Sasha Paegle and Patrick Combes who were part of the Isilon Life Sciences Product team at the time and who both have deep experience with genomics and bioinformatics research and work constantly with Big Data. We learned from them how user defined metadata was used in Life Science research to provide phenotype information which is critical to genomics research. 
 
-#####The Idea
+##### The Idea
 As the four of us worked more closely we learned some important things:
 
 * Most Life Science research groups struggle with adding contextual metadata to their data sources.
@@ -48,7 +48,7 @@ To learn more about iRODS consult the following resources:
 [2]: https://irods.org/uploads/2016/06/technical-overview-2016-web.pdf "iRODS Technical Overview"
 [3]: https://irods.org/uploads/2016/06/irods_beginner_training_2016.pdf "iRODS User Group Meeting 2016 Beginner Training"
 
-#####Creating Metalnx
+##### Creating Metalnx
 
 In 2015 we secured funding to design a tool that would make it easier for our customers to adopt iRODS and apply it, along with user defined metadata, to their research efforts.
 
@@ -71,7 +71,7 @@ As each portion (feature) of Metalnx was completed we demonstrated it with likel
 
 A beta program was put together in 2016 where users tried out the application, provided feedback, and improvements were made based on the feedback.
 
-#####Delivering Metalnx
+##### Delivering Metalnx
 
 As development continued a number of decisions about delivery were made.  These included:
 
@@ -81,7 +81,7 @@ As development continued a number of decisions about delivery were made.  These 
 
 Metalnx was first delivered for general use in late 2016 and with new features / improvements during the first half of 2017.  
 
-#####Metalnx Resources:
+##### Metalnx Resources:
 
 * [Metalnx Github Site] [1]
 * [Metalnx Packages (bintray)] [2]
@@ -98,7 +98,7 @@ Metalnx was first delivered for general use in late 2016 and with new features /
 [6]: https://metalnx.github.io/ "Metalnx .io site"
 
 
-#####Recent Events
+##### Recent Events
 In the spring of 2017 a team of students at North Carolina State University created an initial implementation of user rule deployment via Metalnx.  This initial implementation was enhanced and pulled into the current 1.4 release.  
 
 We wish to acknowledge the student team of Madison Hayes, Daniel Gross, Richard Pajerksi, Andrew Losi, and their faculty advisor Dr. David Sturgill for their efforts in creating the rule deployment implementation as part of their Senior Design project.
