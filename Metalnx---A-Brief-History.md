@@ -3,6 +3,7 @@
 # Metalnx: A Brief History
 
 10/2017
+
 Steve Worth
 
 ##### The Start
@@ -83,20 +84,19 @@ Metalnx was first delivered for general use in late 2016 and with new features /
 
 ##### Metalnx Resources:
 
-* [Metalnx Github Site] [1]
-* [Metalnx Packages (bintray)] [2]
-* [Metalnx Docker Image (Dockerhub)] [3]
-* [Dell EMC Emerging Technologies Blog] [4]
-* [Metalnx Wiki] [5]
-* [Metalnx .io site] [6]
+* [Metalnx Github Site][1]
+* [Metalnx Packages (bintray)][2]
+* [Metalnx Docker Image (Dockerhub)][3]
+* [Dell EMC Emerging Technologies Blog][4]
+* [Metalnx Wiki][5]
+* [Metalnx .io site][6]
 
 [1]: https://github.com/Metalnx  "Metalnx Github Site"
-[2]:  https://bintray.com/metalnx  "Metalnx Packages (bintray)j"
-[3]:  https://hub.docker.com/r/metalnx/metalnx-web/  "Metalnx Docker Image (Dockerhub)"
+[2]: https://bintray.com/metalnx  "Metalnx Packages (bintray)"
+[3]: https://hub.docker.com/r/metalnx/metalnx-web/  "Metalnx Docker Image (Dockerhub)"
 [4]: http://emergingtechblog.emc.com/metalnx-making-irods-easy/  "Dell EMC Emerging Technologies Blog"
 [5]: https://github.com/Metalnx/metalnx-web/wiki "Metalnx Wiki"
 [6]: https://metalnx.github.io/ "Metalnx .io site"
-
 
 ##### Recent Events
 In the spring of 2017 a team of students at North Carolina State University created an initial implementation of user rule deployment via Metalnx.  This initial implementation was enhanced and pulled into the current 1.4 release.  
