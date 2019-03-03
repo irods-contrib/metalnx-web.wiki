@@ -30,5 +30,4 @@
     - [Understanding The mvn Command](https://github.com/Metalnx/metalnx-web/wiki/Build-Metalnx#understanding-the-mvn-command)
     - [Finding the war file](https://github.com/Metalnx/metalnx-web/wiki/Build-Metalnx#finding-the-war-file)
     - [Deploying the war file](https://github.com/Metalnx/metalnx-web/wiki/Build-Metalnx#deploying-the-metalnx-war-file)
-- [LDAP](https://github.com/Metalnx/metalnx-web/wiki/LDAP)
 - [Metalnx History](https://github.com/Metalnx/metalnx-web/wiki/Metalnx---A-Brief-History)
