@@ -1,2 +1,0 @@
-- [Home](https://github.com/Metalnx/metalnx-web/wiki)
-- [Metalnx History](https://github.com/Metalnx/metalnx-web/wiki/Metalnx---A-Brief-History)
